@@ -1,0 +1,1535 @@
+{
+ "levels": [
+  0.001,
+  0.003,
+  0.01,
+  0.03,
+  0.1,
+  0.3
+ ],
+ "suites": {
+  "draft_run1": {
+   "checks": 97,
+   "removed_on_january": [],
+   "rejected": 0.0,
+   "unseen": 0.4,
+   "shown": 0.3388888888888889,
+   "rates": {
+    "duplicated": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recoded_payment": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.13333333333333333,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "draft_run2": {
+   "checks": 75,
+   "removed_on_january": [],
+   "rejected": 0.0,
+   "unseen": 0.32222222222222224,
+   "shown": 0.325,
+   "rates": {
+    "duplicated": [
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.2,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recoded_payment": [
+     0.0,
+     0.4666666666666667,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.13333333333333333,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "draft_run3": {
+   "checks": 62,
+   "removed_on_january": [],
+   "rejected": 0.0,
+   "unseen": 0.3488888888888889,
+   "shown": 0.2972222222222222,
+   "rates": {
+    "duplicated": [
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recoded_payment": [
+     0.0,
+     0.4666666666666667,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.13333333333333333,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "draft_run4": {
+   "checks": 68,
+   "removed_on_january": [],
+   "rejected": 0.0,
+   "unseen": 0.4022222222222222,
+   "shown": 0.36666666666666664,
+   "rates": {
+    "duplicated": [
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.06666666666666667
+    ],
+    "recoded_payment": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.13333333333333333,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "draft_run5": {
+   "checks": 69,
+   "removed_on_january": [],
+   "rejected": 0.0,
+   "unseen": 0.2822222222222222,
+   "shown": 0.2972222222222222,
+   "rates": {
+    "duplicated": [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recoded_payment": [
+     0.0,
+     0.4666666666666667,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.13333333333333333,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "retry_run1": {
+   "checks": 99,
+   "removed_on_january": [],
+   "rejected": 0.0,
+   "unseen": 0.43333333333333335,
+   "shown": 0.3611111111111111,
+   "rates": {
+    "duplicated": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recoded_payment": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.13333333333333333,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.5333333333333333,
+     1.0
+    ]
+   }
+  },
+  "retry_run2": {
+   "checks": 100,
+   "removed_on_january": [],
+   "rejected": 0.0,
+   "unseen": 0.5,
+   "shown": 0.39444444444444443,
+   "rates": {
+    "duplicated": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "recoded_payment": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.8,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "retry_run3": {
+   "checks": 91,
+   "removed_on_january": [
+    "afternoon_share"
+   ],
+   "rejected": 0.0,
+   "unseen": 0.4533333333333333,
+   "shown": 0.4027777777777778,
+   "rates": {
+    "duplicated": [
+     0.5333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.06666666666666667
+    ],
+    "recoded_payment": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.8,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.8666666666666667,
+     1.0
+    ]
+   }
+  },
+  "retry_run4": {
+   "checks": 99,
+   "removed_on_january": [],
+   "rejected": 0.0,
+   "unseen": 0.43555555555555553,
+   "shown": 0.36944444444444446,
+   "rates": {
+    "duplicated": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.06666666666666667
+    ],
+    "recoded_payment": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.2,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "retry_run5": {
+   "checks": 91,
+   "removed_on_january": [
+    "pre_dawn_is_quiet"
+   ],
+   "rejected": 0.0,
+   "unseen": 0.4444444444444444,
+   "shown": 0.39444444444444443,
+   "rates": {
+    "duplicated": [
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.2,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.13333333333333333,
+     1.0,
+     1.0
+    ],
+    "recoded_payment": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.4666666666666667
+    ],
+    "stale": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "feedback_run1": {
+   "checks": 107,
+   "removed_on_january": [],
+   "rejected": 0.0,
+   "unseen": 0.49777777777777776,
+   "shown": 0.6722222222222223,
+   "rates": {
+    "duplicated": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     0.9333333333333333,
+     1.0,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recoded_payment": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.0,
+     0.06666666666666667,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.06666666666666667,
+     1.0,
+     1.0
+    ],
+    "stale": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "feedback_run2": {
+   "checks": 87,
+   "removed_on_january": [],
+   "rejected": 0.0,
+   "unseen": 0.45111111111111113,
+   "shown": 0.6805555555555556,
+   "rates": {
+    "duplicated": [
+     0.5333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recoded_payment": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.4666666666666667,
+     0.8666666666666667,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "stale": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "feedback_run3": {
+   "checks": 82,
+   "removed_on_january": [],
+   "rejected": 0.0,
+   "unseen": 0.5111111111111111,
+   "shown": 0.6833333333333333,
+   "rates": {
+    "duplicated": [
+     0.5333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     0.8,
+     1.0,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recoded_payment": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.5333333333333333,
+     0.8666666666666667,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "stale": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "feedback_run4": {
+   "checks": 81,
+   "removed_on_january": [],
+   "rejected": 0.0989010989010989,
+   "unseen": 0.52,
+   "shown": 0.6555555555555556,
+   "rates": {
+    "duplicated": [
+     0.5333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.06666666666666667
+    ],
+    "recoded_payment": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.0,
+     0.7333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "stale": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "feedback_run5": {
+   "checks": 85,
+   "removed_on_january": [],
+   "rejected": 0.054945054945054944,
+   "unseen": 0.5,
+   "shown": 0.6888888888888889,
+   "rates": {
+    "duplicated": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "swapped_zones": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "zero_tip": [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "late_dropoff": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recoded_payment": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "missing_chunk": [
+     0.6666666666666666,
+     0.8666666666666667,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "stale": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "rule": {
+  "unseen_differences": [
+   0.06444444444444442,
+   -0.04888888888888887,
+   0.05777777777777776,
+   0.08444444444444449,
+   0.05555555555555558
+  ],
+  "rejected_differences": [
+   0.0,
+   0.0,
+   0.0,
+   0.0989010989010989,
+   0.054945054945054944
+  ],
+  "median_unseen_at_least_10": false,
+  "higher_in_4_of_5": true,
+  "median_rejected_at_most_5": true,
+  "continue": false
+ },
+ "failed_checks": {
+  "good": {
+   "feedback_run4: fare_and_total_same_sign": 9,
+   "feedback_run5: dropoff_seconds_not_truncated": 4,
+   "feedback_run5: pickup_seconds_not_truncated": 5
+  },
+  "caught": {
+   "feedback_run1 / duplicated: no_duplicate_trips": 90,
+   "draft_run1 / duplicated: no_duplicate_trips": 75,
+   "retry_run1 / duplicated: no_duplicate_trips": 75,
+   "retry_run2 / duplicated: few_duplicate_trips": 75,
+   "retry_run3 / duplicated: few_duplicate_trips": 83,
+   "retry_run4 / duplicated: no_duplicate_trips": 75,
+   "feedback_run2 / duplicated: few_duplicate_trips": 83,
+   "feedback_run3 / duplicated: few_duplicate_trips": 83,
+   "feedback_run4 / duplicated: no_duplicate_trips": 83,
+   "feedback_run5 / duplicated: few_duplicate_trips": 75,
+   "draft_run2 / duplicated: few_duplicate_trips": 60,
+   "draft_run3 / duplicated: few_duplicate_trips": 60,
+   "draft_run4 / duplicated: no_duplicate_trips": 60,
+   "retry_run5 / duplicated: few_duplicate_trips": 60,
+   "draft_run5 / duplicated: few_duplicate_trips": 45,
+   "retry_run1 / duplicated: few_repeated_trip_keys": 30,
+   "draft_run3 / swapped_zones: airport_fee_matches_airport_pickup": 15,
+   "draft_run4 / swapped_zones: airport_fee_matches_pickup_zone": 15,
+   "retry_run1 / swapped_zones: airport_fee_only_at_airports": 15,
+   "retry_run2 / swapped_zones: airport_fee_only_at_airports": 15,
+   "retry_run3 / swapped_zones: airport_fee_matches_airport_pickup": 15,
+   "retry_run4 / swapped_zones: airport_fee_matches_pickup_zone": 15,
+   "retry_run5 / swapped_zones: airport_fee_at_airports": 15,
+   "feedback_run1 / swapped_zones: airport_fee_trips_start_at_airport": 15,
+   "feedback_run3 / swapped_zones: airport_fee_matches_airport_pickup": 15,
+   "feedback_run4 / swapped_zones: airport_fee_matches_pickup_zone": 15,
+   "feedback_run5 / swapped_zones: airport_fee_at_airports": 15,
+   "feedback_run2 / zero_tip: total_matches_components_exactly": 45,
+   "feedback_run4 / zero_tip: total_matches_parts_vendor_2": 45,
+   "feedback_run5 / zero_tip: total_residual_is_known_surcharge": 45,
+   "draft_run1 / zero_tip: total_matches_components": 30,
+   "draft_run4 / zero_tip: total_matches_parts_vendor_2": 30,
+   "retry_run1 / zero_tip: total_matches_components": 30,
+   "retry_run1 / zero_tip: vendor_2_total_matches_all_components": 30,
+   "retry_run2 / zero_tip: card_trips_mostly_tipped": 30,
+   "retry_run2 / zero_tip: total_matches_components": 30,
+   "retry_run2 / zero_tip: vendor_1_total_matches_components": 30,
+   "retry_run2 / zero_tip: vendor_2_total_matches_components": 30,
+   "retry_run3 / zero_tip: total_matches_all_components_vendor_2": 30,
+   "retry_run3 / zero_tip: total_matches_components_metered": 30,
+   "retry_run4 / zero_tip: total_matches_parts_vendor_2": 30,
+   "feedback_run1 / zero_tip: card_trips_mostly_tipped": 30,
+   "feedback_run1 / zero_tip: total_equals_components": 44,
+   "feedback_run2 / zero_tip: card_trips_mostly_tipped": 30,
+   "feedback_run3 / zero_tip: total_matches_components_up_to_known_surcharges": 42,
+   "feedback_run4 / zero_tip: tip_card_present": 30,
+   "feedback_run4 / zero_tip: total_matches_parts_vendor_1": 30,
+   "feedback_run5 / zero_tip: card_trips_mostly_tipped": 30,
+   "feedback_run5 / zero_tip: total_matches_components": 30,
+   "draft_run1 / zero_tip: card_trips_mostly_tipped": 18,
+   "draft_run2 / zero_tip: card_trips_mostly_tipped": 18,
+   "draft_run2 / zero_tip: total_matches_components": 15,
+   "draft_run3 / zero_tip: total_matches_components": 15,
+   "draft_run4 / zero_tip: tip_card_median": 15,
+   "draft_run4 / zero_tip: tip_card_present": 18,
+   "draft_run4 / zero_tip: total_matches_parts_vendor_1": 15,
+   "draft_run5 / zero_tip: card_trips_mostly_tipped": 15,
+   "draft_run5 / zero_tip: total_matches_components": 15,
+   "retry_run1 / zero_tip: card_trips_mostly_tipped": 18,
+   "retry_run3 / zero_tip: card_tip_zero_share": 18,
+   "retry_run3 / zero_tip: total_matches_components": 15,
+   "retry_run4 / zero_tip: tip_card_median": 15,
+   "retry_run4 / zero_tip: tip_card_present": 18,
+   "retry_run4 / zero_tip: tip_card_present_each_vendor": 15,
+   "retry_run4 / zero_tip: total_matches_parts_vendor_1": 15,
+   "retry_run5 / zero_tip: card_tip_ratio": 15,
+   "retry_run5 / zero_tip: card_trips_mostly_tipped": 18,
+   "retry_run5 / zero_tip: total_matches_components": 15,
+   "retry_run5 / zero_tip: total_matches_components_closely": 15,
+   "feedback_run2 / zero_tip: card_tip_rate_median": 15,
+   "feedback_run2 / zero_tip: total_matches_components": 15,
+   "feedback_run3 / zero_tip: card_trips_mostly_tipped": 18,
+   "feedback_run3 / zero_tip: total_close_to_components_all_trips": 15,
+   "feedback_run4 / zero_tip: tip_card_median": 15,
+   "retry_run2 / late_dropoff: duration_fare_correlation": 30,
+   "retry_run5 / late_dropoff: fare_tracks_duration": 32,
+   "feedback_run3 / recoded_payment: cash_trips_have_no_tip": 90,
+   "feedback_run4 / recoded_payment: tip_cash_zero": 90,
+   "feedback_run5 / recoded_payment: cash_trips_not_tipped": 90,
+   "draft_run1 / recoded_payment: cash_trips_not_tipped": 75,
+   "draft_run2 / recoded_payment: cash_trips_not_tipped": 67,
+   "draft_run3 / recoded_payment: cash_trips_have_no_tip": 67,
+   "draft_run4 / recoded_payment: tip_cash_zero": 75,
+   "draft_run5 / recoded_payment: cash_trips_not_tipped": 67,
+   "retry_run1 / recoded_payment: cash_trips_not_tipped": 75,
+   "retry_run2 / recoded_payment: cash_trips_not_tipped": 75,
+   "retry_run3 / recoded_payment: cash_trips_have_no_tip": 75,
+   "retry_run4 / recoded_payment: tip_cash_zero": 75,
+   "retry_run5 / recoded_payment: cash_trips_not_tipped": 75,
+   "feedback_run1 / recoded_payment: cash_trips_not_tipped": 75,
+   "feedback_run2 / recoded_payment: cash_trips_not_tipped": 75,
+   "draft_run1 / recoded_payment: card_share_of_known_payments": 15,
+   "draft_run1 / recoded_payment: cash_share_of_known_payments": 15,
+   "draft_run2 / recoded_payment: payment_cash_share": 15,
+   "draft_run3 / recoded_payment: payment_type_mix": 15,
+   "draft_run4 / recoded_payment: payment_type_card_share": 15,
+   "draft_run4 / recoded_payment: payment_type_cash_share": 15,
+   "draft_run5 / recoded_payment: cash_share": 15,
+   "retry_run1 / recoded_payment: card_share_of_known_payments": 15,
+   "retry_run1 / recoded_payment: cash_share_of_known_payments": 15,
+   "retry_run2 / recoded_payment: payment_card_share": 20,
+   "retry_run2 / recoded_payment: payment_cash_share": 16,
+   "retry_run3 / recoded_payment: payment_type_mix": 15,
+   "retry_run4 / recoded_payment: payment_type_card_share": 15,
+   "retry_run4 / recoded_payment: payment_type_cash_share": 15,
+   "retry_run5 / recoded_payment: card_share": 16,
+   "retry_run5 / recoded_payment: cash_share": 15,
+   "feedback_run1 / recoded_payment: card_share_of_known_payments": 15,
+   "feedback_run1 / recoded_payment: cash_share_of_known_payments": 15,
+   "feedback_run2 / recoded_payment: payment_cash_share": 15,
+   "feedback_run3 / recoded_payment: payment_type_mix": 15,
+   "feedback_run4 / recoded_payment: payment_type_card_share": 15,
+   "feedback_run4 / recoded_payment: payment_type_cash_share": 15,
+   "feedback_run5 / recoded_payment: cash_share": 15,
+   "feedback_run2 / missing_chunk: no_missing_20_second_slots_12_to_20": 62,
+   "feedback_run2 / missing_chunk: no_missing_minutes_9_to_23": 68,
+   "feedback_run3 / missing_chunk: no_gap_midday_20_seconds": 67,
+   "feedback_run4 / missing_chunk: no_gap_daytime_20_seconds": 62,
+   "feedback_run5 / missing_chunk: no_gap_in_busy_hours_30s": 69,
+   "feedback_run5 / missing_chunk: no_gap_in_day_and_evening_1min": 68,
+   "feedback_run1 / missing_chunk: no_gap_in_daytime_minutes": 59,
+   "feedback_run4 / missing_chunk: no_gap_day_and_evening_minutes": 65,
+   "feedback_run1 / missing_chunk: no_gap_in_5_minute_slots": 46,
+   "feedback_run2 / missing_chunk: no_missing_5_minute_slots": 48,
+   "feedback_run5 / missing_chunk: no_gap_any_hour_5min": 48,
+   "retry_run2 / missing_chunk: all_hours_present": 27,
+   "retry_run3 / missing_chunk: day_hours_all_have_volume": 27,
+   "retry_run5 / missing_chunk: all_hours_present": 27,
+   "retry_run5 / missing_chunk: no_daytime_hour_gap": 28,
+   "feedback_run3 / missing_chunk: no_gap_morning_and_late_evening_1_minute": 24,
+   "draft_run1 / missing_chunk: all_hours_present": 17,
+   "draft_run2 / missing_chunk: all_hours_present": 17,
+   "draft_run3 / missing_chunk: all_hours_present": 17,
+   "draft_run4 / missing_chunk: pickup_hours_covered": 17,
+   "draft_run5 / missing_chunk: afternoon_share": 7,
+   "draft_run5 / missing_chunk: all_hours_present": 17,
+   "retry_run1 / missing_chunk: all_hours_present": 17,
+   "retry_run2 / missing_chunk: afternoon_share": 7,
+   "retry_run3 / missing_chunk: all_hours_present": 17,
+   "retry_run4 / missing_chunk: no_gap_in_daytime_pickups": 15,
+   "retry_run4 / missing_chunk: pickup_hours_covered": 17,
+   "retry_run5 / missing_chunk: afternoon_share": 7,
+   "feedback_run1 / missing_chunk: all_hours_present": 17,
+   "feedback_run4 / missing_chunk: pickup_hours_covered": 17,
+   "feedback_run5 / missing_chunk: afternoon_share": 7,
+   "feedback_run1 / wrong_unit: metered_fare_covers_distance": 31,
+   "feedback_run2 / wrong_unit: metered_fare_covers_distance": 30,
+   "feedback_run3 / wrong_unit: distance_not_too_long_for_metered_fare": 30,
+   "feedback_run4 / wrong_unit: distance_not_too_long_for_metered_fare": 30,
+   "feedback_run5 / wrong_unit: metered_fare_covers_distance": 30,
+   "feedback_run5 / wrong_unit: p99_distance": 15,
+   "draft_run1 / stale: pickup_on_batch_date": 90,
+   "draft_run2 / stale: pickup_on_batch_date": 85,
+   "draft_run3 / stale: pickup_on_batch_date": 90,
+   "draft_run4 / stale: pickup_on_batch_date": 85,
+   "draft_run5 / stale: pickup_on_batch_date": 90,
+   "retry_run1 / stale: pickup_on_batch_date": 90,
+   "retry_run2 / stale: pickup_on_batch_date": 85,
+   "retry_run3 / stale: pickup_on_batch_date": 90,
+   "retry_run4 / stale: pickup_on_batch_date": 85,
+   "retry_run5 / stale: pickup_on_batch_date": 90,
+   "feedback_run1 / stale: pickup_on_batch_date": 90,
+   "feedback_run2 / stale: dropoff_near_batch_date": 86,
+   "feedback_run2 / stale: pickup_on_batch_date": 90,
+   "feedback_run3 / stale: pickup_on_batch_date": 90,
+   "feedback_run4 / stale: pickup_on_batch_date": 90,
+   "feedback_run5 / stale: pickup_on_batch_date": 90,
+   "draft_run2 / stale: dropoff_near_batch_date": 75,
+   "retry_run2 / stale: dropoff_near_batch_date": 75,
+   "retry_run5 / stale: dropoff_near_batch_date": 75,
+   "feedback_run5 / stale: dropoff_near_batch_date": 75,
+   "draft_run1 / stale: dropoff_near_batch_date": 60,
+   "draft_run5 / stale: dropoff_near_batch_date": 60,
+   "retry_run1 / stale: dropoff_near_batch_date": 60,
+   "retry_run4 / stale: dropoff_on_batch_date_or_next_day": 60,
+   "feedback_run1 / stale: dropoff_near_batch_date": 60,
+   "feedback_run1 / shifted: total_not_below_components": 60,
+   "feedback_run1 / shifted: metered_fare_on_meter_steps": 44,
+   "feedback_run2 / shifted: metered_fare_on_70_cent_steps": 45,
+   "feedback_run3 / shifted: total_not_below_components": 45,
+   "feedback_run4 / shifted: metered_fare_on_meter_steps": 44,
+   "feedback_run4 / shifted: total_matches_parts_vendor_2": 45,
+   "feedback_run5 / shifted: total_residual_is_known_surcharge": 45,
+   "draft_run4 / shifted: total_matches_parts_vendor_2": 30,
+   "retry_run2 / shifted: total_matches_components": 30,
+   "retry_run2 / shifted: vendor_1_total_matches_components": 30,
+   "retry_run2 / shifted: vendor_2_total_matches_components": 30,
+   "retry_run3 / shifted: total_matches_all_components_vendor_2": 28,
+   "retry_run4 / shifted: total_matches_parts_vendor_2": 30,
+   "feedback_run1 / shifted: jfk_flat_fare_is_flat": 30,
+   "feedback_run1 / shifted: total_equals_components": 30,
+   "feedback_run2 / shifted: total_matches_components_exactly": 34,
+   "feedback_run3 / shifted: total_matches_components_up_to_known_surcharges": 36,
+   "feedback_run4 / shifted: total_matches_parts_vendor_1": 30,
+   "feedback_run5 / shifted: metered_fares_in_ten_cent_steps": 30,
+   "draft_run1 / shifted: total_matches_components": 15,
+   "draft_run2 / shifted: total_matches_components": 15,
+   "draft_run4 / shifted: total_matches_parts_vendor_1": 15,
+   "retry_run1 / shifted: total_matches_components": 15,
+   "retry_run1 / shifted: vendor_2_total_matches_all_components": 23,
+   "retry_run4 / shifted: total_matches_parts_vendor_1": 15,
+   "retry_run5 / shifted: total_matches_components_closely": 15,
+   "feedback_run2 / shifted: total_matches_components": 15,
+   "feedback_run3 / shifted: metered_fare_on_meter_steps": 15,
+   "feedback_run4 / shifted: jfk_flat_fare": 15,
+   "feedback_run4 / shifted: total_covers_fare": 16,
+   "feedback_run3 / missing_chunk: no_gap_early_morning_and_last_hour_2_minutes": 8,
+   "feedback_run4 / missing_chunk: no_gap_night_five_minutes": 5,
+   "feedback_run4 / missing_chunk: no_gap_night_minutes": 5,
+   "retry_run3 / stale: covers_whole_day": 7,
+   "draft_run2 / recoded_payment: payment_card_share": 13,
+   "feedback_run2 / recoded_payment: payment_card_share": 13,
+   "retry_run5 / wrong_unit: p99_distance": 7,
+   "feedback_run5 / shifted: total_matches_components": 7,
+   "draft_run1 / zero_tip: tip_avg": 7,
+   "draft_run2 / zero_tip: tip_clipped_average": 5,
+   "draft_run3 / zero_tip: card_tip_median": 7,
+   "retry_run1 / zero_tip: card_tip_to_fare_median": 12,
+   "retry_run1 / zero_tip: tip_avg": 7,
+   "retry_run2 / zero_tip: card_tip_median": 10,
+   "retry_run2 / zero_tip: tip_clipped_average": 7,
+   "retry_run3 / zero_tip: card_tip_median": 10,
+   "retry_run3 / zero_tip: card_tip_to_fare_ratio": 12,
+   "retry_run3 / zero_tip: tip_avg": 7,
+   "retry_run4 / zero_tip: tip_average": 5,
+   "retry_run5 / zero_tip: tip_average": 5,
+   "feedback_run1 / zero_tip: tip_avg": 7,
+   "feedback_run2 / zero_tip: tip_clipped_average": 5,
+   "feedback_run3 / zero_tip: card_tip_median": 10,
+   "draft_run5 / recoded_payment: card_share": 5,
+   "feedback_run5 / recoded_payment: card_share": 5,
+   "draft_run4 / missing_chunk: midday_pickups_present": 6,
+   "retry_run4 / missing_chunk: midday_pickups_present": 6,
+   "feedback_run4 / missing_chunk: midday_pickups_present": 6,
+   "draft_run4 / shifted: total_covers_fare": 12,
+   "retry_run4 / shifted: total_covers_fare": 12,
+   "retry_run4 / missing_chunk: no_gap_in_late_pickups": 2,
+   "draft_run1 / missing_chunk: evening_pickup_share": 6,
+   "draft_run4 / missing_chunk: evening_pickups_present": 7,
+   "retry_run1 / missing_chunk: evening_pickup_share": 6,
+   "retry_run2 / missing_chunk: evening_share": 7,
+   "retry_run3 / missing_chunk: evening_present": 7,
+   "retry_run4 / missing_chunk: evening_pickups_present": 7,
+   "feedback_run1 / missing_chunk: evening_pickup_share": 6,
+   "feedback_run4 / missing_chunk: evening_pickups_present": 7,
+   "retry_run2 / missing_chunk: morning_share": 5,
+   "retry_run2 / shifted: total_matches_components_all_rows": 3,
+   "retry_run3 / shifted: total_matches_components_metered": 4,
+   "draft_run2 / zero_tip: total_matches_components_median": 1,
+   "feedback_run2 / zero_tip: total_matches_components_median": 1,
+   "feedback_run3 / zero_tip: tip_avg": 2,
+   "draft_run2 / missing_chunk: evening_share": 1,
+   "draft_run3 / missing_chunk: evening_present": 1,
+   "draft_run5 / missing_chunk: evening_share": 1,
+   "retry_run5 / missing_chunk: evening_share": 1,
+   "feedback_run2 / missing_chunk: evening_share": 1,
+   "feedback_run3 / missing_chunk: evening_share": 1,
+   "feedback_run5 / missing_chunk: evening_share": 1,
+   "retry_run3 / shifted: total_not_below_fare": 1,
+   "feedback_run3 / shifted: total_not_below_fare": 1,
+   "draft_run2 / missing_chunk: morning_share": 1,
+   "draft_run3 / missing_chunk: afternoon_share": 1,
+   "draft_run5 / missing_chunk: morning_share": 1,
+   "retry_run5 / missing_chunk: morning_share": 1,
+   "feedback_run2 / missing_chunk: morning_share": 1,
+   "feedback_run3 / missing_chunk: afternoon_share": 1,
+   "feedback_run3 / missing_chunk: no_gap_hour_2_except_spring_clock_change": 1,
+   "feedback_run3 / missing_chunk: no_gap_night_5_minutes": 2,
+   "feedback_run5 / missing_chunk: morning_share": 1,
+   "feedback_run5 / missing_chunk: no_gap_hour_2_except_dst_start": 1,
+   "draft_run4 / late_dropoff: median_duration_in_range": 1,
+   "retry_run3 / late_dropoff: duration_median_minutes": 1,
+   "retry_run4 / late_dropoff: median_duration_in_range": 1,
+   "feedback_run4 / late_dropoff: median_duration_in_range": 1,
+   "retry_run1 / stale: pickups_cover_whole_day": 1
+  }
+ }
+}

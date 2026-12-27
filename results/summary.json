@@ -1,0 +1,492 @@
+{
+ "levels": [
+  0.001,
+  0.003,
+  0.01,
+  0.03,
+  0.1,
+  0.3
+ ],
+ "good_days": 91,
+ "damage_days": [
+  "2024-02-01",
+  "2024-02-06",
+  "2024-02-12",
+  "2024-02-18",
+  "2024-02-24",
+  "2024-03-01",
+  "2024-03-07",
+  "2024-03-13",
+  "2024-03-19",
+  "2024-03-25",
+  "2024-03-31",
+  "2024-07-13",
+  "2024-07-19",
+  "2024-07-25",
+  "2024-07-31"
+ ],
+ "suites": [
+  {
+   "suite": "simple",
+   "checks": 16,
+   "removed_on_january": 0,
+   "false_alarm_rate": 0.0,
+   "mean_catch_rate": 0.0,
+   "smallest_missing_chunk": null,
+   "smallest_wrong_unit": null,
+   "smallest_stale": null,
+   "smallest_shifted": null,
+   "rates": {
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "suite": "ai_run1",
+   "checks": 97,
+   "removed_on_january": 0,
+   "false_alarm_rate": 0.0,
+   "mean_catch_rate": 0.33888888888888885,
+   "smallest_missing_chunk": 0.3,
+   "smallest_wrong_unit": null,
+   "smallest_stale": 0.001,
+   "smallest_shifted": 0.3,
+   "rates": {
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.13333333333333333,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "suite": "ai_run2",
+   "checks": 75,
+   "removed_on_january": 0,
+   "false_alarm_rate": 0.0,
+   "mean_catch_rate": 0.325,
+   "smallest_missing_chunk": 0.3,
+   "smallest_wrong_unit": null,
+   "smallest_stale": 0.003,
+   "smallest_shifted": 0.3,
+   "rates": {
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.13333333333333333,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "suite": "ai_run3",
+   "checks": 62,
+   "removed_on_january": 0,
+   "false_alarm_rate": 0.0,
+   "mean_catch_rate": 0.2972222222222222,
+   "smallest_missing_chunk": 0.3,
+   "smallest_wrong_unit": null,
+   "smallest_stale": 0.001,
+   "smallest_shifted": null,
+   "rates": {
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.13333333333333333,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "suite": "ai_run4",
+   "checks": 68,
+   "removed_on_january": 0,
+   "false_alarm_rate": 0.0,
+   "mean_catch_rate": 0.3666666666666667,
+   "smallest_missing_chunk": 0.3,
+   "smallest_wrong_unit": null,
+   "smallest_stale": 0.003,
+   "smallest_shifted": 0.1,
+   "rates": {
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.13333333333333333,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "suite": "ai_run5",
+   "checks": 69,
+   "removed_on_january": 0,
+   "false_alarm_rate": 0.0,
+   "mean_catch_rate": 0.2972222222222222,
+   "smallest_missing_chunk": 0.3,
+   "smallest_wrong_unit": null,
+   "smallest_stale": 0.001,
+   "smallest_shifted": null,
+   "rates": {
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.13333333333333333,
+     1.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stale": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "suite": "stat_k2",
+   "checks": 56,
+   "removed_on_january": 0,
+   "false_alarm_rate": 0.8571428571428571,
+   "mean_catch_rate": 0.15,
+   "smallest_missing_chunk": 0.3,
+   "smallest_wrong_unit": 0.3,
+   "smallest_stale": null,
+   "smallest_shifted": null,
+   "rates": {
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.06666666666666667,
+     0.0,
+     0.3333333333333333,
+     0.8666666666666667
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.4,
+     1.0
+    ],
+    "stale": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.06666666666666667,
+     0.2
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.13333333333333333,
+     0.5333333333333333
+    ]
+   }
+  },
+  {
+   "suite": "stat_k3",
+   "checks": 56,
+   "removed_on_january": 0,
+   "false_alarm_rate": 0.6263736263736264,
+   "mean_catch_rate": 0.07777777777777778,
+   "smallest_missing_chunk": null,
+   "smallest_wrong_unit": null,
+   "smallest_stale": null,
+   "smallest_shifted": null,
+   "rates": {
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.06666666666666667,
+     0.13333333333333333,
+     0.4
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.6
+    ],
+    "stale": [
+     0.0,
+     0.0,
+     0.06666666666666667,
+     0.0,
+     0.06666666666666667,
+     0.13333333333333333
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.06666666666666667,
+     0.06666666666666667,
+     0.26666666666666666
+    ]
+   }
+  },
+  {
+   "suite": "stat_k4",
+   "checks": 56,
+   "removed_on_january": 0,
+   "false_alarm_rate": 0.4945054945054945,
+   "mean_catch_rate": 0.041666666666666664,
+   "smallest_missing_chunk": null,
+   "smallest_wrong_unit": null,
+   "smallest_stale": null,
+   "smallest_shifted": null,
+   "rates": {
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.06666666666666667,
+     0.4
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.06666666666666667,
+     0.3333333333333333
+    ],
+    "stale": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.06666666666666667,
+     0.06666666666666667
+    ]
+   }
+  },
+  {
+   "suite": "stat_k6",
+   "checks": 56,
+   "removed_on_january": 0,
+   "false_alarm_rate": 0.3626373626373626,
+   "mean_catch_rate": 0.005555555555555556,
+   "smallest_missing_chunk": null,
+   "smallest_wrong_unit": null,
+   "smallest_stale": null,
+   "smallest_shifted": null,
+   "rates": {
+    "missing_chunk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "wrong_unit": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.13333333333333333
+    ],
+    "stale": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shifted": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ ],
+ "removed": {
+  "simple": [],
+  "ai_run1": [],
+  "ai_run2": [],
+  "ai_run3": [],
+  "ai_run4": [],
+  "ai_run5": [],
+  "stat_k2": [],
+  "stat_k3": [],
+  "stat_k4": [],
+  "stat_k6": []
+ }
+}

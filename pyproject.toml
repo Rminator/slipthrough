@@ -1,0 +1,16 @@
+[project]
+name = "slipthrough"
+version = "0.0.1"
+description = "Measures how much damaged data gets past your data checks, and how often they reject good data"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = ["duckdb>=1.0"]
+[project.optional-dependencies]
+test = ["pytest"]
+plot = ["matplotlib"]
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools]
+packages = ["slipthrough"]

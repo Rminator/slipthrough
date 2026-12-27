@@ -1,0 +1,278 @@
+[
+ {
+  "name": "row_count_in_range",
+  "sql": "count(*) between 45000 and 200000"
+ },
+ {
+  "name": "single_batch_date",
+  "sql": "count(*) = count(batch_date) and count(distinct batch_date) = 1"
+ },
+ {
+  "name": "core_ids_and_times_not_null",
+  "sql": "count(*) filter (where VendorID is null or tpep_pickup_datetime is null or tpep_dropoff_datetime is null or PULocationID is null or DOLocationID is null or payment_type is null) = 0"
+ },
+ {
+  "name": "core_amounts_not_null",
+  "sql": "count(*) filter (where trip_distance is null or fare_amount is null or extra is null or mta_tax is null or tip_amount is null or tolls_amount is null or improvement_surcharge is null or total_amount is null) = 0"
+ },
+ {
+  "name": "optional_null_share",
+  "sql": "count(*) filter (where passenger_count is null or RatecodeID is null or store_and_fwd_flag is null or congestion_surcharge is null or Airport_fee is null) <= 0.4 * count(*)"
+ },
+ {
+  "name": "optional_nulls_occur_together",
+  "sql": "count(*) filter (where (passenger_count is null)::int + (RatecodeID is null)::int + (store_and_fwd_flag is null)::int + (congestion_surcharge is null)::int + (Airport_fee is null)::int not in (0, 5)) <= 0.01 * count(*)"
+ },
+ {
+  "name": "optional_nulls_only_for_payment_type_0",
+  "sql": "count(*) filter (where passenger_count is null and payment_type <> 0) <= 0.01 * count(*)"
+ },
+ {
+  "name": "pickup_on_batch_date",
+  "sql": "count(*) filter (where tpep_pickup_datetime::date <> batch_date) = 0"
+ },
+ {
+  "name": "dropoff_not_before_pickup",
+  "sql": "count(*) filter (where tpep_dropoff_datetime < tpep_pickup_datetime) <= 0.03 * count(*)"
+ },
+ {
+  "name": "dropoff_near_batch_date",
+  "sql": "count(*) filter (where tpep_dropoff_datetime::date < batch_date or tpep_dropoff_datetime::date > batch_date + 1) <= 0.005 * count(*)"
+ },
+ {
+  "name": "few_very_long_trips",
+  "sql": "count(*) filter (where date_diff('second', tpep_pickup_datetime, tpep_dropoff_datetime) > 18000) <= 0.02 * count(*)"
+ },
+ {
+  "name": "few_zero_duration_trips",
+  "sql": "count(*) filter (where tpep_dropoff_datetime = tpep_pickup_datetime) <= 0.05 * count(*)"
+ },
+ {
+  "name": "median_duration_minutes",
+  "sql": "median(date_diff('second', tpep_pickup_datetime, tpep_dropoff_datetime)) between 420 and 1500"
+ },
+ {
+  "name": "all_hours_present",
+  "sql": "count(distinct hour(tpep_pickup_datetime)) >= 23"
+ },
+ {
+  "name": "afternoon_share",
+  "sql": "count(*) filter (where hour(tpep_pickup_datetime) between 12 and 17) between 0.2 * count(*) and 0.55 * count(*)"
+ },
+ {
+  "name": "evening_share",
+  "sql": "count(*) filter (where hour(tpep_pickup_datetime) >= 18) between 0.15 * count(*) and 0.55 * count(*)"
+ },
+ {
+  "name": "morning_share",
+  "sql": "count(*) filter (where hour(tpep_pickup_datetime) between 6 and 11) between 0.06 * count(*) and 0.4 * count(*)"
+ },
+ {
+  "name": "pickup_seconds_not_truncated",
+  "sql": "count(*) filter (where second(tpep_pickup_datetime) = 0) <= 0.1 * count(*)"
+ },
+ {
+  "name": "few_duplicate_trips",
+  "sql": "count(distinct hash(VendorID, tpep_pickup_datetime, tpep_dropoff_datetime, PULocationID, DOLocationID, trip_distance, fare_amount, total_amount)) >= 0.99 * count(*)"
+ },
+ {
+  "name": "vendor_known",
+  "sql": "count(*) filter (where VendorID not in (1, 2, 6, 7)) <= 0.01 * count(*)"
+ },
+ {
+  "name": "main_vendors_present",
+  "sql": "count(*) filter (where VendorID = 1) >= 0.08 * count(*) and count(*) filter (where VendorID = 2) >= 0.5 * count(*)"
+ },
+ {
+  "name": "passenger_count_valid",
+  "sql": "count(*) filter (where passenger_count < 0 or passenger_count > 9) = 0"
+ },
+ {
+  "name": "passenger_count_average",
+  "sql": "avg(passenger_count) between 1.05 and 1.85"
+ },
+ {
+  "name": "few_zero_passenger_trips",
+  "sql": "count(*) filter (where passenger_count = 0) <= 0.08 * count(*)"
+ },
+ {
+  "name": "ratecode_valid",
+  "sql": "count(*) filter (where RatecodeID not in (1, 2, 3, 4, 5, 6, 99)) = 0"
+ },
+ {
+  "name": "standard_ratecode_dominates",
+  "sql": "count(*) filter (where RatecodeID = 1) >= 0.8 * count(RatecodeID)"
+ },
+ {
+  "name": "store_and_fwd_flag_valid",
+  "sql": "count(*) filter (where store_and_fwd_flag not in ('Y', 'N')) = 0"
+ },
+ {
+  "name": "store_and_fwd_mostly_n",
+  "sql": "count(*) filter (where store_and_fwd_flag = 'Y') <= 0.05 * count(*)"
+ },
+ {
+  "name": "location_ids_valid",
+  "sql": "count(*) filter (where PULocationID not between 1 and 265 or DOLocationID not between 1 and 265) = 0"
+ },
+ {
+  "name": "location_variety",
+  "sql": "count(distinct PULocationID) >= 120 and count(distinct DOLocationID) >= 180"
+ },
+ {
+  "name": "location_averages",
+  "sql": "avg(PULocationID) between 150 and 176 and avg(DOLocationID) between 150 and 176"
+ },
+ {
+  "name": "few_unknown_locations",
+  "sql": "count(*) filter (where PULocationID in (264, 265) or DOLocationID in (264, 265)) <= 0.06 * count(*)"
+ },
+ {
+  "name": "few_same_zone_trips",
+  "sql": "count(*) filter (where PULocationID = DOLocationID) <= 0.15 * count(*)"
+ },
+ {
+  "name": "payment_type_valid",
+  "sql": "count(*) filter (where payment_type not between 0 and 6) = 0"
+ },
+ {
+  "name": "card_share",
+  "sql": "count(*) filter (where payment_type = 1) between 0.45 * count(*) and 0.95 * count(*)"
+ },
+ {
+  "name": "cash_share",
+  "sql": "count(*) filter (where payment_type = 2) between 0.04 * count(*) and 0.35 * count(*)"
+ },
+ {
+  "name": "few_no_charge_or_dispute",
+  "sql": "count(*) filter (where payment_type in (3, 4, 5, 6)) <= 0.1 * count(*)"
+ },
+ {
+  "name": "distance_not_negative",
+  "sql": "count(*) filter (where trip_distance < 0) = 0"
+ },
+ {
+  "name": "few_zero_distance_trips",
+  "sql": "count(*) filter (where trip_distance = 0) <= 0.1 * count(*)"
+ },
+ {
+  "name": "few_extreme_distances",
+  "sql": "count(*) filter (where trip_distance > 100) <= 0.005 * count(*)"
+ },
+ {
+  "name": "median_distance",
+  "sql": "median(trip_distance) between 1.2 and 2.6"
+ },
+ {
+  "name": "p99_distance",
+  "sql": "quantile_cont(trip_distance, 0.99) between 12 and 30"
+ },
+ {
+  "name": "median_speed_mph",
+  "sql": "median(trip_distance * 3600.0 / date_diff('second', tpep_pickup_datetime, tpep_dropoff_datetime)) filter (where trip_distance > 0 and tpep_dropoff_datetime > tpep_pickup_datetime) between 6 and 18"
+ },
+ {
+  "name": "median_fare",
+  "sql": "median(fare_amount) between 9 and 20"
+ },
+ {
+  "name": "p99_fare",
+  "sql": "quantile_cont(fare_amount, 0.99) between 50 and 130"
+ },
+ {
+  "name": "few_negative_fares",
+  "sql": "count(*) filter (where fare_amount < 0) <= 0.08 * count(*)"
+ },
+ {
+  "name": "few_zero_fares",
+  "sql": "count(*) filter (where fare_amount = 0) <= 0.04 * count(*)"
+ },
+ {
+  "name": "few_extreme_amounts",
+  "sql": "count(*) filter (where abs(fare_amount) > 500 or abs(total_amount) > 1000) <= 0.002 * count(*)"
+ },
+ {
+  "name": "fare_tracks_distance",
+  "sql": "corr(fare_amount, trip_distance) filter (where trip_distance between 0.1 and 50 and fare_amount between 1 and 300) >= 0.7"
+ },
+ {
+  "name": "median_fare_per_mile",
+  "sql": "median(fare_amount / trip_distance) filter (where trip_distance > 0.1 and fare_amount > 0) between 4.5 and 12"
+ },
+ {
+  "name": "median_total",
+  "sql": "median(total_amount) between 15 and 30"
+ },
+ {
+  "name": "total_matches_components",
+  "sql": "count(*) filter (where abs(total_amount - (fare_amount + extra + mta_tax + tip_amount + tolls_amount + improvement_surcharge)) <= 6) >= 0.93 * count(*)"
+ },
+ {
+  "name": "total_sign_matches_fare",
+  "sql": "count(*) filter (where (fare_amount > 0 and total_amount < 0) or (fare_amount < 0 and total_amount > 0)) <= 0.03 * count(*)"
+ },
+ {
+  "name": "extra_average",
+  "sql": "avg(extra) between 0.4 and 2.5"
+ },
+ {
+  "name": "extra_range",
+  "sql": "count(*) filter (where abs(extra) > 20) <= 0.001 * count(*)"
+ },
+ {
+  "name": "mta_tax_standard",
+  "sql": "count(*) filter (where abs(abs(mta_tax) - 0.5) < 0.001) >= 0.9 * count(*)"
+ },
+ {
+  "name": "mta_tax_average",
+  "sql": "avg(mta_tax) between 0.4 and 0.52"
+ },
+ {
+  "name": "improvement_surcharge_standard",
+  "sql": "count(*) filter (where abs(abs(improvement_surcharge) - 1.0) < 0.001) >= 0.9 * count(*)"
+ },
+ {
+  "name": "improvement_surcharge_average",
+  "sql": "avg(improvement_surcharge) between 0.8 and 1.01"
+ },
+ {
+  "name": "tip_average",
+  "sql": "avg(tip_amount) between 1.5 and 5.5"
+ },
+ {
+  "name": "few_negative_or_extreme_tips",
+  "sql": "count(*) filter (where tip_amount < 0 or tip_amount > 200) <= 0.01 * count(*)"
+ },
+ {
+  "name": "card_trips_mostly_tipped",
+  "sql": "count(*) filter (where payment_type = 1 and tip_amount > 0) >= 0.75 * count(*) filter (where payment_type = 1)"
+ },
+ {
+  "name": "cash_trips_not_tipped",
+  "sql": "count(*) filter (where payment_type = 2 and tip_amount <> 0) <= 0.02 * count(*) filter (where payment_type = 2)"
+ },
+ {
+  "name": "tolls_average",
+  "sql": "avg(tolls_amount) between 0.15 and 1.4"
+ },
+ {
+  "name": "tolls_mostly_zero",
+  "sql": "count(*) filter (where tolls_amount = 0) between 0.75 * count(*) and 0.99 * count(*)"
+ },
+ {
+  "name": "congestion_surcharge_average",
+  "sql": "avg(congestion_surcharge) between 1.7 and 2.5"
+ },
+ {
+  "name": "congestion_surcharge_range",
+  "sql": "count(*) filter (where abs(congestion_surcharge) > 5) <= 0.001 * count(*)"
+ },
+ {
+  "name": "airport_fee_average",
+  "sql": "avg(Airport_fee) between 0.02 and 0.45"
+ },
+ {
+  "name": "airport_fee_range",
+  "sql": "count(*) filter (where abs(Airport_fee) > 5) <= 0.001 * count(*)"
+ }
+]
