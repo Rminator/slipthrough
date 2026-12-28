@@ -1,0 +1,59 @@
+"""Download the study 3 datasets and build one table of daily batches each. `python prepare_study3.py bitcoin|weather`"""
+import re, sys, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+import duckdb
+
+DATA = Path(__file__).parent / "data"
+MONTHS = ("2026-01", "2026-02", "2026-03", "2026-07")  # January is what check writers see
+BTC = "https://aws-public-blockchain.s3.us-east-2.amazonaws.com/"
+BTC_COLS = ["block_number", "index", "block_timestamp", "version", "size", "virtual_size", "lock_time", "input_count",
+            "output_count", "is_coinbase", "input_value", "output_value", "fee"]
+GHCN = "https://noaa-ghcn-pds.s3.amazonaws.com/csv.gz/by_year/2026.csv.gz"
+
+
+def bitcoin(con):
+    import fsspec, pyarrow.parquet as pq
+    keys = []
+    for m in MONTHS:
+        xml = urllib.request.urlopen(f"{BTC}?list-type=2&prefix=v1.0/btc/transactions/date={m}&max-keys=1000").read().decode()
+        keys += re.findall(r"<Key>([^<]+\.parquet)</Key>", xml)
+
+    def fetch(key):
+        out = DATA / "bitcoin" / (re.search(r"date=([\d-]+)", key)[1] + "_" + key.rsplit("/", 1)[1][:10] + ".parquet")
+        if not out.exists():
+            with fsspec.open(BTC + key, block_size=2**20, cache_type="readahead") as f:
+                t = pq.read_table(f, columns=BTC_COLS)  # reads only these columns, about 2% of the file
+            pq.write_table(t, out.with_suffix(".part"))
+            out.with_suffix(".part").rename(out)
+    (DATA / "bitcoin").mkdir(parents=True, exist_ok=True)
+    with ThreadPoolExecutor(8) as ex:
+        list(ex.map(fetch, keys))
+    con.execute(f"""create or replace table rows as select * exclude (index), index as tx_index, block_timestamp::date batch_date,
+        block_number * 100000 + index rid from '{DATA}/bitcoin/*.parquet' where hash(block_number, index) % 4 = 0
+        order by batch_date, rid""")  # a fixed quarter of the transactions
+
+
+def weather(con):
+    f = DATA / "ghcn_2026.csv.gz"
+    if not f.exists():
+        urllib.request.urlretrieve(GHCN, f.with_suffix(".part"))
+        f.with_suffix(".part").rename(f)
+    el = {"tmax": 10, "tmin": 10, "prcp": 10, "snow": 1, "snow_depth": 1}
+    code = {"snow_depth": "SNWD"}
+    cols = ", ".join(f"max(v) filter (where e = '{code.get(c, c.upper())}') / {d}.0 as {c}" for c, d in el.items())
+    con.execute(f"""create or replace table rows as select *, row_number() over (order by batch_date, station_id) rid from (
+        select s station_id, d obs_date, d batch_date, any_value(src order by e) source, max(t) obs_time, {cols}
+        from (select column0 s, strptime(column1, '%Y%m%d')::date d, column2 e, column3::double v, column6 src, column7::int t
+              from read_csv('{f}', header = false, all_varchar = true))
+        where strftime(d, '%Y-%m') in {MONTHS} and e in ('TMAX', 'TMIN', 'PRCP', 'SNOW', 'SNWD') group by s, d)
+        where tmax is not null and tmin is not null  -- stations that measure temperature
+        order by batch_date, rid""")
+
+
+if __name__ == "__main__":
+    name = sys.argv[1]
+    DATA.mkdir(exist_ok=True)
+    con = duckdb.connect(str(DATA / f"{name}.duckdb"))
+    {"bitcoin": bitcoin, "weather": weather}[name](con)
+    print(con.sql("select strftime(batch_date, '%Y-%m') as m, count(distinct batch_date) as n_days, count(*) as n_rows, count(distinct rid) as n_ids from rows group by 1 order by 1"))

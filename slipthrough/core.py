@@ -97,15 +97,15 @@ def failed_by_suite(con, suites, table="batch"):
     return {s: {c["name"] for c in v if pool[c["sql"]] in bad} for s, v in suites.items()}
 
 
-def _one_day(con, suites, day, kinds, levels, seed):
+def _one_day(con, suites, day, kinds, levels, seed, source, hurt):
     con = con.cursor()  # own temp tables, so days can run side by side
-    con.execute("create or replace temp table batch as select * from trips where batch_date = ?", [day])
+    con.execute(f"create or replace temp table batch as select * from {source} where batch_date = ?", [day])
     clean = failed_by_suite(con, suites)
     good = [{"suite": s, "day": str(day), "rejected": bool(f), "failed": sorted(f)} for s, f in clean.items()]
     caught = []
     for kind in kinds:
         for level in levels:
-            damage(con, kind, day, level, seed)
+            hurt(con, kind, day, level, seed, source)
             for s, bad in failed_by_suite(con, suites, "damaged as batch").items():
                 new = bad - clean[s]
                 caught.append({"suite": s, "day": str(day), "damage": kind, "level": level,
@@ -114,16 +114,18 @@ def _one_day(con, suites, day, kinds, levels, seed):
     return good, caught
 
 
-def evaluate(con, suites, good_days, damage_days, levels, seed=0, workers=4, kinds=DAMAGE):
+def evaluate(con, suites, good_days, damage_days, levels, seed=0, workers=4, kinds=DAMAGE,
+             source="trips", hurt=damage):
     """Return (good, caught): one row per suite and day, and per suite, day, damage and level.
 
-    `damage_days` must be among `good_days`.
+    `damage_days` must be among `good_days`. `hurt` makes the damaged table (see `damage`); for other
+    datasets pass `tables.Table.damage` with that dataset's `source`.
     """
     hit = set(damage_days)
     if not hit <= set(good_days):
         raise ValueError("damage_days must be among good_days")
     with ThreadPoolExecutor(workers) as ex:
-        parts = list(ex.map(lambda d: _one_day(con, suites, d, kinds if d in hit else (), levels, seed), good_days))
+        parts = list(ex.map(lambda d: _one_day(con, suites, d, kinds if d in hit else (), levels, seed, source, hurt), good_days))
     return [x for g, _ in parts for x in g], [x for _, c in parts for x in c]
 
 
