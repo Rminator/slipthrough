@@ -1,0 +1,138 @@
+[
+ {
+  "name": "version_row_count",
+  "sql": "(count(*)) between -31600.367796784223 and 227074.1097322681"
+ },
+ {
+  "name": "version_complete_ratio",
+  "sql": "(count(version) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "version_min",
+  "sql": "(min(version)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "version_median",
+  "sql": "(median(version)) between 1.999998 and 2.000002"
+ },
+ {
+  "name": "version_avg",
+  "sql": "(avg(version)) between -52494.240402139694 and 81663.68651742092"
+ },
+ {
+  "name": "version_unique_ratio",
+  "sql": "(count(distinct version) / count(*)) between -0.0006781228032517073 and 0.0007664576096215918"
+ },
+ {
+  "name": "size_complete_ratio",
+  "sql": "(count(size) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "size_avg",
+  "sql": "(avg(size)) between -142.00591146026625 and 1247.0812331690959"
+ },
+ {
+  "name": "size_min",
+  "sql": "(min(size)) between 51.49824165696663 and 225.3404680204527"
+ },
+ {
+  "name": "virtual_size_complete_ratio",
+  "sql": "(count(virtual_size) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "virtual_size_avg",
+  "sql": "(avg(virtual_size)) between -1.7042129026078783 and 628.7485515352366"
+ },
+ {
+  "name": "virtual_size_min",
+  "sql": "(min(virtual_size)) between 11.141643271057632 and 163.69706640636173"
+ },
+ {
+  "name": "lock_time_complete_ratio",
+  "sql": "(count(lock_time) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "lock_time_avg",
+  "sql": "(avg(lock_time)) between -7785402.872243407 and 9187094.38663256"
+ },
+ {
+  "name": "lock_time_median",
+  "sql": "(median(lock_time)) between -1e-06 and 1e-06"
+ },
+ {
+  "name": "lock_time_max",
+  "sql": "(max(lock_time)) between 1729603310.1785917 and 1807502337.8214083"
+ },
+ {
+  "name": "input_count_complete_ratio",
+  "sql": "(count(input_count) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "input_count_min",
+  "sql": "(min(input_count)) between -1e-06 and 1e-06"
+ },
+ {
+  "name": "input_count_avg",
+  "sql": "(avg(input_count)) between -1.3214865488815013 and 6.282245579979602"
+ },
+ {
+  "name": "input_count_median",
+  "sql": "(median(input_count)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "output_count_complete_ratio",
+  "sql": "(count(output_count) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "output_count_min",
+  "sql": "(min(output_count)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "output_count_avg",
+  "sql": "(avg(output_count)) between 1.850369097358188 and 3.4708534997676423"
+ },
+ {
+  "name": "input_value_complete_ratio",
+  "sql": "(count(input_value) / count(*)) between 0.9992988247190462 and 0.9999995392940382"
+ },
+ {
+  "name": "input_value_avg",
+  "sql": "(avg(input_value)) between -3.6984590871501086 and 7.901046927490231"
+ },
+ {
+  "name": "output_value_complete_ratio",
+  "sql": "(count(output_value) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "output_value_avg",
+  "sql": "(avg(output_value)) between -3.696176277713783 and 7.899468382581653"
+ },
+ {
+  "name": "output_value_min",
+  "sql": "(min(output_value)) between -1.19733187802365e-07 and 1.2102351038301015e-07"
+ },
+ {
+  "name": "fee_complete_ratio",
+  "sql": "(count(fee) / count(*)) between 0.9992988247190462 and 0.9999995392940382"
+ },
+ {
+  "name": "fee_avg",
+  "sql": "(avg(fee)) between -5.559951772958607e-06 and 1.8895548874462585e-05"
+ },
+ {
+  "name": "tx_index_complete_ratio",
+  "sql": "(count(tx_index) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "tx_index_min",
+  "sql": "(min(tx_index)) between -1e-06 and 1e-06"
+ },
+ {
+  "name": "tx_index_avg",
+  "sql": "(avg(tx_index)) between 395.71828240740547 and 3027.063133347975"
+ },
+ {
+  "name": "tx_index_unique_ratio",
+  "sql": "(count(distinct tx_index) / count(*)) between -0.26239432810194974 and 0.36889587530645684"
+ }
+]

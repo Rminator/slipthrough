@@ -1,0 +1,222 @@
+[
+ {
+  "name": "deequ_0",
+  "sql": "count(obs_time) / count(*) >= 0.37",
+  "deequ": ".hasCompleteness(\"obs_time\", _ >= 0.37, Some(\"It should be above 0.37!\"))"
+ },
+ {
+  "name": "deequ_1",
+  "sql": "count(prcp) / count(*) >= 0.73",
+  "deequ": ".hasCompleteness(\"prcp\", _ >= 0.73, Some(\"It should be above 0.73!\"))"
+ },
+ {
+  "name": "deequ_2",
+  "sql": "count(snow) / count(*) >= 0.31",
+  "deequ": ".hasCompleteness(\"snow\", _ >= 0.31, Some(\"It should be above 0.31!\"))"
+ },
+ {
+  "name": "deequ_3",
+  "sql": "count(snow_depth) / count(*) >= 0.49",
+  "deequ": ".hasCompleteness(\"snow_depth\", _ >= 0.49, Some(\"It should be above 0.49!\"))"
+ },
+ {
+  "name": "deequ_4",
+  "sql": "max(obs_time) = 2400.0",
+  "deequ": ".hasMax(\"obs_time\", _ == 2400.0)"
+ },
+ {
+  "name": "deequ_5",
+  "sql": "max(prcp) = 900.4",
+  "deequ": ".hasMax(\"prcp\", _ == 900.4)"
+ },
+ {
+  "name": "deequ_6",
+  "sql": "max(snow) = 762.0",
+  "deequ": ".hasMax(\"snow\", _ == 762.0)"
+ },
+ {
+  "name": "deequ_7",
+  "sql": "max(snow_depth) = 5000.0",
+  "deequ": ".hasMax(\"snow_depth\", _ == 5000.0)"
+ },
+ {
+  "name": "deequ_8",
+  "sql": "max(tmax) = 65.6",
+  "deequ": ".hasMax(\"tmax\", _ == 65.6)"
+ },
+ {
+  "name": "deequ_9",
+  "sql": "max(tmin) = 65.0",
+  "deequ": ".hasMax(\"tmin\", _ == 65.0)"
+ },
+ {
+  "name": "deequ_10",
+  "sql": "max(length(source)) <= 1.0",
+  "deequ": ".hasMaxLength(\"source\", _ <= 1.0)"
+ },
+ {
+  "name": "deequ_11",
+  "sql": "max(length(station_id)) <= 11.0",
+  "deequ": ".hasMaxLength(\"station_id\", _ <= 11.0)"
+ },
+ {
+  "name": "deequ_12",
+  "sql": "avg(obs_time) = 2400.0",
+  "deequ": ".hasMean(\"obs_time\", _ == 2400.0)"
+ },
+ {
+  "name": "deequ_13",
+  "sql": "avg(prcp) = 900.4",
+  "deequ": ".hasMean(\"prcp\", _ == 900.4)"
+ },
+ {
+  "name": "deequ_14",
+  "sql": "avg(snow) = 762.0",
+  "deequ": ".hasMean(\"snow\", _ == 762.0)"
+ },
+ {
+  "name": "deequ_15",
+  "sql": "avg(snow_depth) = 5000.0",
+  "deequ": ".hasMean(\"snow_depth\", _ == 5000.0)"
+ },
+ {
+  "name": "deequ_16",
+  "sql": "avg(tmax) = 65.6",
+  "deequ": ".hasMean(\"tmax\", _ == 65.6)"
+ },
+ {
+  "name": "deequ_17",
+  "sql": "avg(tmin) = 65.0",
+  "deequ": ".hasMean(\"tmin\", _ == 65.0)"
+ },
+ {
+  "name": "deequ_18",
+  "sql": "min(obs_time) = 400.0",
+  "deequ": ".hasMin(\"obs_time\", _ == 400.0)"
+ },
+ {
+  "name": "deequ_19",
+  "sql": "min(prcp) = 0.0",
+  "deequ": ".hasMin(\"prcp\", _ == 0.0)"
+ },
+ {
+  "name": "deequ_20",
+  "sql": "min(snow) = 0.0",
+  "deequ": ".hasMin(\"snow\", _ == 0.0)"
+ },
+ {
+  "name": "deequ_21",
+  "sql": "min(snow_depth) = 0.0",
+  "deequ": ".hasMin(\"snow_depth\", _ == 0.0)"
+ },
+ {
+  "name": "deequ_22",
+  "sql": "min(tmax) = -49.9",
+  "deequ": ".hasMin(\"tmax\", _ == -49.9)"
+ },
+ {
+  "name": "deequ_23",
+  "sql": "min(tmin) = -73.3",
+  "deequ": ".hasMin(\"tmin\", _ == -73.3)"
+ },
+ {
+  "name": "deequ_24",
+  "sql": "min(length(source)) >= 1.0",
+  "deequ": ".hasMinLength(\"source\", _ >= 1.0)"
+ },
+ {
+  "name": "deequ_25",
+  "sql": "min(length(station_id)) >= 11.0",
+  "deequ": ".hasMinLength(\"station_id\", _ >= 11.0)"
+ },
+ {
+  "name": "deequ_26",
+  "sql": "stddev_pop(obs_time) = 684.7728424799604",
+  "deequ": ".hasStandardDeviation(\"obs_time\", _ == 684.7728424799604)"
+ },
+ {
+  "name": "deequ_27",
+  "sql": "stddev_pop(prcp) = 6.658363306072795",
+  "deequ": ".hasStandardDeviation(\"prcp\", _ == 6.658363306072795)"
+ },
+ {
+  "name": "deequ_28",
+  "sql": "stddev_pop(snow) = 27.773809517343384",
+  "deequ": ".hasStandardDeviation(\"snow\", _ == 27.773809517343384)"
+ },
+ {
+  "name": "deequ_29",
+  "sql": "stddev_pop(snow_depth) = 283.0670704931552",
+  "deequ": ".hasStandardDeviation(\"snow_depth\", _ == 283.0670704931552)"
+ },
+ {
+  "name": "deequ_30",
+  "sql": "stddev_pop(tmax) = 12.867817172274696",
+  "deequ": ".hasStandardDeviation(\"tmax\", _ == 12.867817172274696)"
+ },
+ {
+  "name": "deequ_31",
+  "sql": "stddev_pop(tmin) = 12.009760496655703",
+  "deequ": ".hasStandardDeviation(\"tmin\", _ == 12.009760496655703)"
+ },
+ {
+  "name": "deequ_32",
+  "sql": "count(*) = count(obs_date)",
+  "deequ": ".isComplete(\"obs_date\")"
+ },
+ {
+  "name": "deequ_33",
+  "sql": "count(*) = count(source)",
+  "deequ": ".isComplete(\"source\")"
+ },
+ {
+  "name": "deequ_34",
+  "sql": "count(*) = count(station_id)",
+  "deequ": ".isComplete(\"station_id\")"
+ },
+ {
+  "name": "deequ_35",
+  "sql": "count(*) = count(tmax)",
+  "deequ": ".isComplete(\"tmax\")"
+ },
+ {
+  "name": "deequ_36",
+  "sql": "count(*) = count(tmin)",
+  "deequ": ".isComplete(\"tmin\")"
+ },
+ {
+  "name": "deequ_37",
+  "sql": "count(*) filter (where obs_time is null or obs_time::varchar in ('700', '800', '2400')) / count(*) >= 0.89",
+  "deequ": ".isContainedIn(\"obs_time\", Array(\"700\", \"800\", \"2400\"), _ >= 0.89, Some(\"It should be above 0.89!\"))"
+ },
+ {
+  "name": "deequ_38",
+  "sql": "count(*) filter (where source is null or source::varchar in ('7', 'E', '2', 'U', 'C', 'T', '1')) / count(*) >= 0.9",
+  "deequ": ".isContainedIn(\"source\", Array(\"7\", \"E\", \"2\", \"U\", \"C\", \"T\", \"1\"), _ >= 0.9, Some(\"It should be above 0.9!\"))"
+ },
+ {
+  "name": "deequ_39",
+  "sql": "count(*) filter (where source is null or source::varchar in ('7', 'E', '2', 'U', 'C', 'T', '1', 'a', 'd', 'R', 'H', 'D', 'Z', 'N')) = count(*)",
+  "deequ": ".isContainedIn(\"source\", Array(\"7\", \"E\", \"2\", \"U\", \"C\", \"T\", \"1\", \"a\", \"d\", \"R\", \"H\", \"D\", \"Z\", \"N\"))"
+ },
+ {
+  "name": "deequ_40",
+  "sql": "coalesce(min(obs_time) >= 0, true)",
+  "deequ": ".isNonNegative(\"obs_time\")"
+ },
+ {
+  "name": "deequ_41",
+  "sql": "coalesce(min(prcp) >= 0, true)",
+  "deequ": ".isNonNegative(\"prcp\")"
+ },
+ {
+  "name": "deequ_42",
+  "sql": "coalesce(min(snow) >= 0, true)",
+  "deequ": ".isNonNegative(\"snow\")"
+ },
+ {
+  "name": "deequ_43",
+  "sql": "coalesce(min(snow_depth) >= 0, true)",
+  "deequ": ".isNonNegative(\"snow_depth\")"
+ }
+]

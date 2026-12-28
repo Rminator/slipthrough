@@ -1,0 +1,342 @@
+[
+ {
+  "name": "deequ_0",
+  "sql": "count(fee) / count(*) >= 0.99",
+  "deequ": ".hasCompleteness(\"fee\", _ >= 0.99, Some(\"It should be above 0.99!\"))"
+ },
+ {
+  "name": "deequ_1",
+  "sql": "count(input_value) / count(*) >= 0.99",
+  "deequ": ".hasCompleteness(\"input_value\", _ >= 0.99, Some(\"It should be above 0.99!\"))"
+ },
+ {
+  "name": "deequ_2",
+  "sql": "max(block_number) = 934541.0",
+  "deequ": ".hasMax(\"block_number\", _ == 934541.0)"
+ },
+ {
+  "name": "deequ_3",
+  "sql": "max(fee) = 0.0174948",
+  "deequ": ".hasMax(\"fee\", _ == 0.0174948)"
+ },
+ {
+  "name": "deequ_4",
+  "sql": "max(input_count) = 1706.0",
+  "deequ": ".hasMax(\"input_count\", _ == 1706.0)"
+ },
+ {
+  "name": "deequ_5",
+  "sql": "max(input_value) = 96185.35690426",
+  "deequ": ".hasMax(\"input_value\", _ == 96185.35690426)"
+ },
+ {
+  "name": "deequ_6",
+  "sql": "max(lock_time) = 1.769872605E9",
+  "deequ": ".hasMax(\"lock_time\", _ == 1.769872605E9)"
+ },
+ {
+  "name": "deequ_7",
+  "sql": "max(output_count) = 1863.0",
+  "deequ": ".hasMax(\"output_count\", _ == 1863.0)"
+ },
+ {
+  "name": "deequ_8",
+  "sql": "max(output_value) = 96185.35687859",
+  "deequ": ".hasMax(\"output_value\", _ == 96185.35687859)"
+ },
+ {
+  "name": "deequ_9",
+  "sql": "max(size) = 3990463.0",
+  "deequ": ".hasMax(\"size\", _ == 3990463.0)"
+ },
+ {
+  "name": "deequ_10",
+  "sql": "max(tx_index) = 7615.0",
+  "deequ": ".hasMax(\"tx_index\", _ == 7615.0)"
+ },
+ {
+  "name": "deequ_11",
+  "sql": "max(version) = 2.103906798E9",
+  "deequ": ".hasMax(\"version\", _ == 2.103906798E9)"
+ },
+ {
+  "name": "deequ_12",
+  "sql": "max(virtual_size) = 997750.0",
+  "deequ": ".hasMax(\"virtual_size\", _ == 997750.0)"
+ },
+ {
+  "name": "deequ_13",
+  "sql": "avg(block_number) = 934541.0",
+  "deequ": ".hasMean(\"block_number\", _ == 934541.0)"
+ },
+ {
+  "name": "deequ_14",
+  "sql": "avg(fee) = 0.0174948",
+  "deequ": ".hasMean(\"fee\", _ == 0.0174948)"
+ },
+ {
+  "name": "deequ_15",
+  "sql": "avg(input_count) = 1706.0",
+  "deequ": ".hasMean(\"input_count\", _ == 1706.0)"
+ },
+ {
+  "name": "deequ_16",
+  "sql": "avg(input_value) = 96185.35690426",
+  "deequ": ".hasMean(\"input_value\", _ == 96185.35690426)"
+ },
+ {
+  "name": "deequ_17",
+  "sql": "avg(lock_time) = 1.769872605E9",
+  "deequ": ".hasMean(\"lock_time\", _ == 1.769872605E9)"
+ },
+ {
+  "name": "deequ_18",
+  "sql": "avg(output_count) = 1863.0",
+  "deequ": ".hasMean(\"output_count\", _ == 1863.0)"
+ },
+ {
+  "name": "deequ_19",
+  "sql": "avg(output_value) = 96185.35687859",
+  "deequ": ".hasMean(\"output_value\", _ == 96185.35687859)"
+ },
+ {
+  "name": "deequ_20",
+  "sql": "avg(size) = 3990463.0",
+  "deequ": ".hasMean(\"size\", _ == 3990463.0)"
+ },
+ {
+  "name": "deequ_21",
+  "sql": "avg(tx_index) = 7615.0",
+  "deequ": ".hasMean(\"tx_index\", _ == 7615.0)"
+ },
+ {
+  "name": "deequ_22",
+  "sql": "avg(version) = 2.103906798E9",
+  "deequ": ".hasMean(\"version\", _ == 2.103906798E9)"
+ },
+ {
+  "name": "deequ_23",
+  "sql": "avg(virtual_size) = 997750.0",
+  "deequ": ".hasMean(\"virtual_size\", _ == 997750.0)"
+ },
+ {
+  "name": "deequ_24",
+  "sql": "min(block_number) = 930341.0",
+  "deequ": ".hasMin(\"block_number\", _ == 930341.0)"
+ },
+ {
+  "name": "deequ_25",
+  "sql": "min(fee) = 0.0",
+  "deequ": ".hasMin(\"fee\", _ == 0.0)"
+ },
+ {
+  "name": "deequ_26",
+  "sql": "min(input_count) = 0.0",
+  "deequ": ".hasMin(\"input_count\", _ == 0.0)"
+ },
+ {
+  "name": "deequ_27",
+  "sql": "min(input_value) = 2.94E-6",
+  "deequ": ".hasMin(\"input_value\", _ == 2.94E-6)"
+ },
+ {
+  "name": "deequ_28",
+  "sql": "min(lock_time) = 0.0",
+  "deequ": ".hasMin(\"lock_time\", _ == 0.0)"
+ },
+ {
+  "name": "deequ_29",
+  "sql": "min(output_count) = 1.0",
+  "deequ": ".hasMin(\"output_count\", _ == 1.0)"
+ },
+ {
+  "name": "deequ_30",
+  "sql": "min(output_value) = 0.0",
+  "deequ": ".hasMin(\"output_value\", _ == 0.0)"
+ },
+ {
+  "name": "deequ_31",
+  "sql": "min(size) = 133.0",
+  "deequ": ".hasMin(\"size\", _ == 133.0)"
+ },
+ {
+  "name": "deequ_32",
+  "sql": "min(tx_index) = 0.0",
+  "deequ": ".hasMin(\"tx_index\", _ == 0.0)"
+ },
+ {
+  "name": "deequ_33",
+  "sql": "min(version) = 1.0",
+  "deequ": ".hasMin(\"version\", _ == 1.0)"
+ },
+ {
+  "name": "deequ_34",
+  "sql": "min(virtual_size) = 82.0",
+  "deequ": ".hasMin(\"virtual_size\", _ == 82.0)"
+ },
+ {
+  "name": "deequ_35",
+  "sql": "stddev_pop(block_number) = 1248.1152099729059",
+  "deequ": ".hasStandardDeviation(\"block_number\", _ == 1248.1152099729059)"
+ },
+ {
+  "name": "deequ_36",
+  "sql": "stddev_pop(fee) = 4.418828316020432E-5",
+  "deequ": ".hasStandardDeviation(\"fee\", _ == 4.418828316020432E-5)"
+ },
+ {
+  "name": "deequ_37",
+  "sql": "stddev_pop(input_count) = 23.46197788331894",
+  "deequ": ".hasStandardDeviation(\"input_count\", _ == 23.46197788331894)"
+ },
+ {
+  "name": "deequ_38",
+  "sql": "stddev_pop(input_value) = 122.90124393832937",
+  "deequ": ".hasStandardDeviation(\"input_value\", _ == 122.90124393832937)"
+ },
+ {
+  "name": "deequ_39",
+  "sql": "stddev_pop(lock_time) = 2.4630259339366183E7",
+  "deequ": ".hasStandardDeviation(\"lock_time\", _ == 2.4630259339366183E7)"
+ },
+ {
+  "name": "deequ_40",
+  "sql": "stddev_pop(output_count) = 9.05218948558409",
+  "deequ": ".hasStandardDeviation(\"output_count\", _ == 9.05218948558409)"
+ },
+ {
+  "name": "deequ_41",
+  "sql": "stddev_pop(output_value) = 122.87992706329459",
+  "deequ": ".hasStandardDeviation(\"output_value\", _ == 122.87992706329459)"
+ },
+ {
+  "name": "deequ_42",
+  "sql": "stddev_pop(size) = 6156.050685344853",
+  "deequ": ".hasStandardDeviation(\"size\", _ == 6156.050685344853)"
+ },
+ {
+  "name": "deequ_43",
+  "sql": "stddev_pop(tx_index) = 1167.8821759362597",
+  "deequ": ".hasStandardDeviation(\"tx_index\", _ == 1167.8821759362597)"
+ },
+ {
+  "name": "deequ_44",
+  "sql": "stddev_pop(version) = 4355460.242914375",
+  "deequ": ".hasStandardDeviation(\"version\", _ == 4355460.242914375)"
+ },
+ {
+  "name": "deequ_45",
+  "sql": "stddev_pop(virtual_size) = 2168.489695192792",
+  "deequ": ".hasStandardDeviation(\"virtual_size\", _ == 2168.489695192792)"
+ },
+ {
+  "name": "deequ_46",
+  "sql": "count(*) = count(block_number)",
+  "deequ": ".isComplete(\"block_number\")"
+ },
+ {
+  "name": "deequ_47",
+  "sql": "count(*) = count(block_timestamp)",
+  "deequ": ".isComplete(\"block_timestamp\")"
+ },
+ {
+  "name": "deequ_48",
+  "sql": "count(*) = count(input_count)",
+  "deequ": ".isComplete(\"input_count\")"
+ },
+ {
+  "name": "deequ_49",
+  "sql": "count(*) = count(is_coinbase)",
+  "deequ": ".isComplete(\"is_coinbase\")"
+ },
+ {
+  "name": "deequ_50",
+  "sql": "count(*) = count(lock_time)",
+  "deequ": ".isComplete(\"lock_time\")"
+ },
+ {
+  "name": "deequ_51",
+  "sql": "count(*) = count(output_count)",
+  "deequ": ".isComplete(\"output_count\")"
+ },
+ {
+  "name": "deequ_52",
+  "sql": "count(*) = count(output_value)",
+  "deequ": ".isComplete(\"output_value\")"
+ },
+ {
+  "name": "deequ_53",
+  "sql": "count(*) = count(size)",
+  "deequ": ".isComplete(\"size\")"
+ },
+ {
+  "name": "deequ_54",
+  "sql": "count(*) = count(tx_index)",
+  "deequ": ".isComplete(\"tx_index\")"
+ },
+ {
+  "name": "deequ_55",
+  "sql": "count(*) = count(version)",
+  "deequ": ".isComplete(\"version\")"
+ },
+ {
+  "name": "deequ_56",
+  "sql": "count(*) = count(virtual_size)",
+  "deequ": ".isComplete(\"virtual_size\")"
+ },
+ {
+  "name": "deequ_57",
+  "sql": "coalesce(min(block_number) >= 0, true)",
+  "deequ": ".isNonNegative(\"block_number\")"
+ },
+ {
+  "name": "deequ_58",
+  "sql": "coalesce(min(fee) >= 0, true)",
+  "deequ": ".isNonNegative(\"fee\")"
+ },
+ {
+  "name": "deequ_59",
+  "sql": "coalesce(min(input_count) >= 0, true)",
+  "deequ": ".isNonNegative(\"input_count\")"
+ },
+ {
+  "name": "deequ_60",
+  "sql": "coalesce(min(input_value) >= 0, true)",
+  "deequ": ".isNonNegative(\"input_value\")"
+ },
+ {
+  "name": "deequ_61",
+  "sql": "coalesce(min(lock_time) >= 0, true)",
+  "deequ": ".isNonNegative(\"lock_time\")"
+ },
+ {
+  "name": "deequ_62",
+  "sql": "coalesce(min(output_count) >= 0, true)",
+  "deequ": ".isNonNegative(\"output_count\")"
+ },
+ {
+  "name": "deequ_63",
+  "sql": "coalesce(min(output_value) >= 0, true)",
+  "deequ": ".isNonNegative(\"output_value\")"
+ },
+ {
+  "name": "deequ_64",
+  "sql": "coalesce(min(size) >= 0, true)",
+  "deequ": ".isNonNegative(\"size\")"
+ },
+ {
+  "name": "deequ_65",
+  "sql": "coalesce(min(tx_index) >= 0, true)",
+  "deequ": ".isNonNegative(\"tx_index\")"
+ },
+ {
+  "name": "deequ_66",
+  "sql": "coalesce(min(version) >= 0, true)",
+  "deequ": ".isNonNegative(\"version\")"
+ },
+ {
+  "name": "deequ_67",
+  "sql": "coalesce(min(virtual_size) >= 0, true)",
+  "deequ": ".isNonNegative(\"virtual_size\")"
+ }
+]

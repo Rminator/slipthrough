@@ -1,0 +1,174 @@
+[
+ {
+  "name": "version_row_count",
+  "sql": "(count(*)) between -31600.367796784223 and 227074.1097322681"
+ },
+ {
+  "name": "version_complete_ratio",
+  "sql": "(count(version) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "version_min",
+  "sql": "(min(version)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "version_median",
+  "sql": "(median(version)) between 1.999998 and 2.000002"
+ },
+ {
+  "name": "version_avg",
+  "sql": "(avg(version)) between -52494.240402139694 and 81663.68651742092"
+ },
+ {
+  "name": "version_unique_ratio",
+  "sql": "(count(distinct version) / count(*)) between -0.0006781228032517073 and 0.0007664576096215918"
+ },
+ {
+  "name": "size_complete_ratio",
+  "sql": "(count(size) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "size_avg",
+  "sql": "(avg(size)) between -142.00591146026625 and 1247.0812331690959"
+ },
+ {
+  "name": "size_min",
+  "sql": "(min(size)) between 51.49824165696663 and 225.3404680204527"
+ },
+ {
+  "name": "size_ks",
+  "sql": "(greatest(abs(avg(case when size is not null then (size <= 139)::int end) - 8.876177326298141e-05), abs(avg(case when size is not null then (size <= 191)::int end) - 0.06910597169485674), abs(avg(case when size is not null then (size <= 192)::int end) - 0.11204694511563687), abs(avg(case when size is not null then (size <= 196)::int end) - 0.15002712165294146), abs(avg(case when size is not null then (size <= 219)::int end) - 0.20026628531978893), abs(avg(case when size is not null then (size <= 222)::int end) - 0.3678189259825435), abs(avg(case when size is not null then (size <= 223)::int end) - 0.4395778884560383), abs(avg(case when size is not null then (size <= 224)::int end) - 0.4508999457566941), abs(avg(case when size is not null then (size <= 234)::int end) - 0.5099265249765768), abs(avg(case when size is not null then (size <= 286)::int end) - 0.5500862961684502), abs(avg(case when size is not null then (size <= 340)::int end) - 0.6033630849647419), abs(avg(case when size is not null then (size <= 353)::int end) - 0.6545490408797278), abs(avg(case when size is not null then (size <= 355)::int end) - 0.7116918980225849), abs(avg(case when size is not null then (size <= 367)::int end) - 0.7906208392918783), abs(avg(case when size is not null then (size <= 370)::int end) - 0.8128605947038808), abs(avg(case when size is not null then (size <= 381)::int end) - 0.8581389614872528), abs(avg(case when size is not null then (size <= 489)::int end) - 0.9013758074855762), abs(avg(case when size is not null then (size <= 787)::int end) - 0.9502934069727305))) <= 0.8719557238968828"
+ },
+ {
+  "name": "virtual_size_complete_ratio",
+  "sql": "(count(virtual_size) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "virtual_size_avg",
+  "sql": "(avg(virtual_size)) between -1.7042129026078783 and 628.7485515352366"
+ },
+ {
+  "name": "virtual_size_min",
+  "sql": "(min(virtual_size)) between 11.141643271057632 and 163.69706640636173"
+ },
+ {
+  "name": "virtual_size_ks",
+  "sql": "(greatest(abs(avg(case when virtual_size is not null then (virtual_size <= 88)::int end) - 8.876177326298141e-05), abs(avg(case when virtual_size is not null then (virtual_size <= 110)::int end) - 0.08242023768430395), abs(avg(case when virtual_size is not null then (virtual_size <= 113)::int end) - 0.12101188421519798), abs(avg(case when virtual_size is not null then (virtual_size <= 127)::int end) - 0.15266038759307657), abs(avg(case when virtual_size is not null then (virtual_size <= 140)::int end) - 0.24066275457369693), abs(avg(case when virtual_size is not null then (virtual_size <= 141)::int end) - 0.38179397406183735), abs(avg(case when virtual_size is not null then (virtual_size <= 142)::int end) - 0.4093495734503674), abs(avg(case when virtual_size is not null then (virtual_size <= 151)::int end) - 0.4501306770550816), abs(avg(case when virtual_size is not null then (virtual_size <= 165)::int end) - 0.5031411805315844), abs(avg(case when virtual_size is not null then (virtual_size <= 182)::int end) - 0.552936535332117), abs(avg(case when virtual_size is not null then (virtual_size <= 194)::int end) - 0.6028699640021697), abs(avg(case when virtual_size is not null then (virtual_size <= 196)::int end) - 0.6589378174466196), abs(avg(case when virtual_size is not null then (virtual_size <= 208)::int end) - 0.7557769120765324), abs(avg(case when virtual_size is not null then (virtual_size <= 212)::int end) - 0.8020612456235514), abs(avg(case when virtual_size is not null then (virtual_size <= 228)::int end) - 0.850071502539573), abs(avg(case when virtual_size is not null then (virtual_size <= 303)::int end) - 0.9000641057251344), abs(avg(case when virtual_size is not null then (virtual_size <= 498)::int end) - 0.950036984072193))) <= 0.8544303478165675"
+ },
+ {
+  "name": "virtual_size_unique_ratio",
+  "sql": "(count(distinct virtual_size) / count(*)) between -0.024575875768833903 and 0.0678718850040029"
+ },
+ {
+  "name": "lock_time_complete_ratio",
+  "sql": "(count(lock_time) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "lock_time_avg",
+  "sql": "(avg(lock_time)) between -7785402.872243407 and 9187094.38663256"
+ },
+ {
+  "name": "lock_time_median",
+  "sql": "(median(lock_time)) between -1e-06 and 1e-06"
+ },
+ {
+  "name": "lock_time_max",
+  "sql": "(max(lock_time)) between 1729603310.1785917 and 1807502337.8214083"
+ },
+ {
+  "name": "input_count_complete_ratio",
+  "sql": "(count(input_count) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "input_count_min",
+  "sql": "(min(input_count)) between -1e-06 and 1e-06"
+ },
+ {
+  "name": "input_count_avg",
+  "sql": "(avg(input_count)) between -1.3214865488815013 and 6.282245579979602"
+ },
+ {
+  "name": "input_count_median",
+  "sql": "(median(input_count)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "input_count_unique_ratio",
+  "sql": "(count(distinct input_count) / count(*)) between -0.0030878515812357192 and 0.007297803952075215"
+ },
+ {
+  "name": "output_count_complete_ratio",
+  "sql": "(count(output_count) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "output_count_min",
+  "sql": "(min(output_count)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "output_count_avg",
+  "sql": "(avg(output_count)) between 1.850369097358188 and 3.4708534997676423"
+ },
+ {
+  "name": "output_count_unique_ratio",
+  "sql": "(count(distinct output_count) / count(*)) between -0.0038108296643825437 and 0.007078165674613531"
+ },
+ {
+  "name": "input_value_complete_ratio",
+  "sql": "(count(input_value) / count(*)) between 0.9992988247190462 and 0.9999995392940382"
+ },
+ {
+  "name": "input_value_avg",
+  "sql": "(avg(input_value)) between -3.6984590871501193 and 7.901046927490247"
+ },
+ {
+  "name": "input_value_min",
+  "sql": "(min(input_value)) between 1.0505975067680088e-07 and 5.998811217065135e-06"
+ },
+ {
+  "name": "output_value_complete_ratio",
+  "sql": "(count(output_value) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "output_value_avg",
+  "sql": "(avg(output_value)) between -3.69617627771376 and 7.899468382581614"
+ },
+ {
+  "name": "output_value_min",
+  "sql": "(min(output_value)) between -1.19733187802365e-07 and 1.2102351038301015e-07"
+ },
+ {
+  "name": "output_value_ks",
+  "sql": "(greatest(abs(avg(case when output_value is not null then (output_value <= 0.0)::int end) - 2.9587257754327135e-05), abs(avg(case when output_value is not null then (output_value <= 6.83e-06)::int end) - 0.05017012673208738), abs(avg(case when output_value is not null then (output_value <= 5.037e-05)::int end) - 0.10004438088663149), abs(avg(case when output_value is not null then (output_value <= 9.408e-05)::int end) - 0.15001725923369003), abs(avg(case when output_value is not null then (output_value <= 0.00020829)::int end) - 0.2), abs(avg(case when output_value is not null then (output_value <= 0.00032393)::int end) - 0.2500024656048129), abs(avg(case when output_value is not null then (output_value <= 0.00045332)::int end) - 0.30000493120962574), abs(avg(case when output_value is not null then (output_value <= 0.0005926799999999999)::int end) - 0.3500073968144386), abs(avg(case when output_value is not null then (output_value <= 0.00088173)::int end) - 0.4), abs(avg(case when output_value is not null then (output_value <= 0.0011924499999999998)::int end) - 0.4500024656048129), abs(avg(case when output_value is not null then (output_value <= 0.00165258)::int end) - 0.5000049312096257), abs(avg(case when output_value is not null then (output_value <= 0.00238363)::int end) - 0.5500073968144386), abs(avg(case when output_value is not null then (output_value <= 0.00377887)::int end) - 0.6), abs(avg(case when output_value is not null then (output_value <= 0.0060583899999999994)::int end) - 0.6500024656048129), abs(avg(case when output_value is not null then (output_value <= 0.01013387)::int end) - 0.7000049312096257), abs(avg(case when output_value is not null then (output_value <= 0.01765393)::int end) - 0.7500073968144386), abs(avg(case when output_value is not null then (output_value <= 0.03609147)::int end) - 0.8), abs(avg(case when output_value is not null then (output_value <= 0.09836310000000001)::int end) - 0.8500024656048129), abs(avg(case when output_value is not null then (output_value <= 0.35957769)::int end) - 0.9000049312096258), abs(avg(case when output_value is not null then (output_value <= 1.9485419499999999)::int end) - 0.9500073968144386))) <= 0.8822844529271083"
+ },
+ {
+  "name": "fee_complete_ratio",
+  "sql": "(count(fee) / count(*)) between 0.9992988247190462 and 0.9999995392940382"
+ },
+ {
+  "name": "fee_avg",
+  "sql": "(avg(fee)) between -5.5599517729585e-06 and 1.889554887446246e-05"
+ },
+ {
+  "name": "fee_unique_ratio",
+  "sql": "(count(distinct fee) / count(*)) between -0.07756761911710319 and 0.16196304614831297"
+ },
+ {
+  "name": "tx_index_complete_ratio",
+  "sql": "(count(tx_index) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "tx_index_min",
+  "sql": "(min(tx_index)) between -1e-06 and 1e-06"
+ },
+ {
+  "name": "tx_index_avg",
+  "sql": "(avg(tx_index)) between 395.71828240740547 and 3027.063133347975"
+ },
+ {
+  "name": "tx_index_unique_ratio",
+  "sql": "(count(distinct tx_index) / count(*)) between -0.26239432810194974 and 0.36889587530645684"
+ },
+ {
+  "name": "tx_index_ks",
+  "sql": "(greatest(abs(avg(case when tx_index is not null then (tx_index <= 0)::int end) - 0.00034518467380048324), abs(avg(case when tx_index is not null then (tx_index <= 147)::int end) - 0.05021943882834459), abs(avg(case when tx_index is not null then (tx_index <= 295)::int end) - 0.10014300507914592), abs(avg(case when tx_index is not null then (tx_index <= 445)::int end) - 0.1501750579417131), abs(avg(case when tx_index is not null then (tx_index <= 596)::int end) - 0.20012821145026874), abs(avg(case when tx_index is not null then (tx_index <= 749)::int end) - 0.25005177770107007), abs(avg(case when tx_index is not null then (tx_index <= 905)::int end) - 0.30000493120962574), abs(avg(case when tx_index is not null then (tx_index <= 1063)::int end) - 0.3503328566497362), abs(avg(case when tx_index is not null then (tx_index <= 1223)::int end) - 0.4002564229005375), abs(avg(case when tx_index is not null then (tx_index <= 1386)::int end) - 0.45010108979732727), abs(avg(case when tx_index is not null then (tx_index <= 1552)::int end) - 0.5001331426598945), abs(avg(case when tx_index is not null then (tx_index <= 1721)::int end) - 0.5500567089106958), abs(avg(case when tx_index is not null then (tx_index <= 1896)::int end) - 0.6000197248385029), abs(avg(case when tx_index is not null then (tx_index <= 2076)::int end) - 0.6501602643128359), abs(avg(case when tx_index is not null then (tx_index <= 2263)::int end) - 0.7001627299176488), abs(avg(case when tx_index is not null then (tx_index <= 2471)::int end) - 0.7502145076187189), abs(avg(case when tx_index is not null then (tx_index <= 2704)::int end) - 0.8001676611272746), abs(avg(case when tx_index is not null then (tx_index <= 2964)::int end) - 0.8500024656048129), abs(avg(case when tx_index is not null then (tx_index <= 3264)::int end) - 0.9001035554021402), abs(avg(case when tx_index is not null then (tx_index <= 3664)::int end) - 0.950036984072193))) <= 0.48140482513509364"
+ }
+]

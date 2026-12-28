@@ -1,0 +1,98 @@
+[
+ {
+  "name": "station_id_row_count",
+  "sql": "(count(*)) between 10368.318107288558 and 11355.552860453377"
+ },
+ {
+  "name": "station_id_complete_ratio",
+  "sql": "(count(station_id) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "station_id_unique_ratio",
+  "sql": "(count(distinct station_id) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "station_id_str_len",
+  "sql": "(avg(length(station_id))) between 10.999989 and 11.000011"
+ },
+ {
+  "name": "station_id_l1",
+  "sql": "(abs(count(*) filter (where station_id = 'ACW00011647') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AGM00060452') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AGM00060550') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AGM00060690') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AJ000037575') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AJ000037675') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AJ000037735') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AJ000037747') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AJ000037749') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AJ000037756') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AJ000037985') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037609') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037618') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037682') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037699') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037704') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037711') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037772') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037785') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037787') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037792') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037801') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037815') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037880') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037897') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AM000037958') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AMM00037717') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'AQW00061705') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ARM00087148') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ARM00087320') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ARM00087420') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ARM00087640') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ARM00087641') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ARM00087774') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ARM00087823') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ARM00087904') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ASM00094998') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ASN00001006') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ASN00001007') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ASN00001019') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ASN00001020') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ASN00001025') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ASN00002056') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ASN00003003') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ASN00003032') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ASN00003080') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ASN00003093') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ASN00004019') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ASN00004032') / count(station_id) - 9.304922303898763e-05) + abs(count(*) filter (where station_id = 'ASN00004083') / count(station_id) - 9.304922303898763e-05)) <= 0.0035815524287359174"
+ },
+ {
+  "name": "source_complete_ratio",
+  "sql": "(count(source) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "source_distinct",
+  "sql": "(count(distinct source)) between 13.999986 and 14.000014"
+ },
+ {
+  "name": "source_str_len",
+  "sql": "(avg(length(source))) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "source_l1",
+  "sql": "(abs(count(*) filter (where source = '7') / count(source) - 0.3255792314134177) + abs(count(*) filter (where source = 'E') / count(source) - 0.12375546664185354) + abs(count(*) filter (where source = '2') / count(source) - 0.1105424769703173) + abs(count(*) filter (where source = 'U') / count(source) - 0.10877454173257653) + abs(count(*) filter (where source = 'C') / count(source) - 0.08755931887968735) + abs(count(*) filter (where source = 'T') / count(source) - 0.07723085512235973) + abs(count(*) filter (where source = '1') / count(source) - 0.07471852610030706) + abs(count(*) filter (where source = 'a') / count(source) - 0.04875779287242951) + abs(count(*) filter (where source = 'd') / count(source) - 0.0195403368381874) + abs(count(*) filter (where source = 'R') / count(source) - 0.013399088117614219) + abs(count(*) filter (where source = 'H') / count(source) - 0.006234297943612171) + abs(count(*) filter (where source = 'D') / count(source) - 0.0031636735833255793) + abs(count(*) filter (where source = 'Z') / count(source) - 0.0005582953382339258) + abs(count(*) filter (where source = 'N') / count(source) - 0.00018609844607797525)) <= 0.15688525876689208"
+ },
+ {
+  "name": "obs_time_complete_ratio",
+  "sql": "(count(obs_time) / count(*)) between 0.3593597777592933 and 0.40361228450692166"
+ },
+ {
+  "name": "obs_time_max",
+  "sql": "(max(obs_time)) between 2399.9976 and 2400.0024"
+ },
+ {
+  "name": "obs_time_avg",
+  "sql": "(avg(obs_time)) between 1177.746001999178 and 1219.2389926950802"
+ },
+ {
+  "name": "tmax_complete_ratio",
+  "sql": "(count(tmax) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "tmax_avg",
+  "sql": "(avg(tmax)) between -15.957946619701561 and 26.221799264491978"
+ },
+ {
+  "name": "tmax_unique_ratio",
+  "sql": "(count(distinct tmax) / count(*)) between 0.00027598297843056674 and 0.13402828655284227"
+ },
+ {
+  "name": "tmin_complete_ratio",
+  "sql": "(count(tmin) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "tmin_avg",
+  "sql": "(avg(tmin)) between -26.24648876102092 and 16.64201351335653"
+ },
+ {
+  "name": "tmin_unique_ratio",
+  "sql": "(count(distinct tmin) / count(*)) between 0.00031220315654516273 and 0.12422211180279429"
+ },
+ {
+  "name": "prcp_complete_ratio",
+  "sql": "(count(prcp) / count(*)) between 0.6512470403568829 and 0.8254740549355388"
+ },
+ {
+  "name": "prcp_avg",
+  "sql": "(avg(prcp)) between -5.898622431402428 and 9.520589109039483"
+ },
+ {
+  "name": "snow_complete_ratio",
+  "sql": "(count(snow) / count(*)) between 0.26451568950852083 and 0.3692882274554106"
+ },
+ {
+  "name": "snow_avg",
+  "sql": "(avg(snow)) between -53.65914513241299 and 67.24702831034988"
+ },
+ {
+  "name": "snow_depth_complete_ratio",
+  "sql": "(count(snow_depth) / count(*)) between 0.4614040560020516 and 0.5409908503694199"
+ },
+ {
+  "name": "snow_depth_avg",
+  "sql": "(avg(snow_depth)) between -26.434177454171817 and 341.17067652909407"
+ }
+]

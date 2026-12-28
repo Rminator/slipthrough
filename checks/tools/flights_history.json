@@ -1,0 +1,206 @@
+[
+ {
+  "name": "airline_row_count",
+  "sql": "(count(*)) between 5232.102674475191 and 29864.865067460294"
+ },
+ {
+  "name": "airline_complete_ratio",
+  "sql": "(count(airline) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "airline_distinct",
+  "sql": "(count(distinct airline)) between 12.999987 and 13.000013"
+ },
+ {
+  "name": "airline_str_len",
+  "sql": "(avg(length(airline))) between 1.999998 and 2.000002"
+ },
+ {
+  "name": "flight_number_complete_ratio",
+  "sql": "(count(flight_number) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "flight_number_min",
+  "sql": "(min(flight_number)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "flight_number_avg",
+  "sql": "(avg(flight_number)) between 2390.1152731496472 and 2697.0283398627403"
+ },
+ {
+  "name": "origin_complete_ratio",
+  "sql": "(count(origin) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "origin_str_len",
+  "sql": "(avg(length(origin))) between 2.999997 and 3.000003"
+ },
+ {
+  "name": "origin_l1",
+  "sql": "(abs(count(*) filter (where origin = 'ORD') / count(origin) - 0.047886414972571796) + abs(count(*) filter (where origin = 'ATL') / count(origin) - 0.04543401097128106) + abs(count(*) filter (where origin = 'DEN') / count(origin) - 0.04543401097128106) + abs(count(*) filter (where origin = 'DFW') / count(origin) - 0.04504678928686673) + abs(count(*) filter (where origin = 'MCO') / count(origin) - 0.02988060664730558) + abs(count(*) filter (where origin = 'PHX') / count(origin) - 0.029493384962891254) + abs(count(*) filter (where origin = 'LAX') / count(origin) - 0.028009035172636334) + abs(count(*) filter (where origin = 'CLT') / count(origin) - 0.02729912875121007) + abs(count(*) filter (where origin = 'LAS') / count(origin) - 0.02426589222329784) + abs(count(*) filter (where origin = 'MIA') / count(origin) - 0.022781542433042916) + abs(count(*) filter (where origin = 'SEA') / count(origin) - 0.02116811874798322) + abs(count(*) filter (where origin = 'SFO') / count(origin) - 0.020974507905776058) + abs(count(*) filter (where origin = 'DCA') / count(origin) - 0.01942562116811875) + abs(count(*) filter (where origin = 'DTW') / count(origin) - 0.01878025169409487) + abs(count(*) filter (where origin = 'EWR') / count(origin) - 0.01878025169409487) + abs(count(*) filter (where origin = 'SLC') / count(origin) - 0.01845756695708293) + abs(count(*) filter (where origin = 'IAH') / count(origin) - 0.01787673443046144) + abs(count(*) filter (where origin = 'FLL') / count(origin) - 0.01729590190383995) + abs(count(*) filter (where origin = 'BOS') / count(origin) - 0.017102291061632784) + abs(count(*) filter (where origin = 'JFK') / count(origin) - 0.015617941271377864) + abs(count(*) filter (where origin = 'LGA') / count(origin) - 0.015295256534365925) + abs(count(*) filter (where origin = 'MSP') / count(origin) - 0.015295256534365925) + abs(count(*) filter (where origin = 'BNA') / count(origin) - 0.013939980638915779) + abs(count(*) filter (where origin = 'PHL') / count(origin) - 0.013101000322684736) + abs(count(*) filter (where origin = 'BWI') / count(origin) - 0.012842852533075185) + abs(count(*) filter (where origin = 'SAN') / count(origin) - 0.012778315585672797) + abs(count(*) filter (where origin = 'TPA') / count(origin) - 0.012197483059051308) + abs(count(*) filter (where origin = 'HNL') / count(origin) - 0.010390448531784446) + abs(count(*) filter (where origin = 'AUS') / count(origin) - 0.010325911584382058) + abs(count(*) filter (where origin = 'DAL') / count(origin) - 0.00877702484672475) + abs(count(*) filter (where origin = 'MDW') / count(origin) - 0.00787350758309132) + abs(count(*) filter (where origin = 'STL') / count(origin) - 0.007808970635688932) + abs(count(*) filter (where origin = 'PDX') / count(origin) - 0.007744433688286544) + abs(count(*) filter (where origin = 'IAD') / count(origin) - 0.007550822846079381) + abs(count(*) filter (where origin = 'HOU') / count(origin) - 0.007421748951274605) + abs(count(*) filter (where origin = 'RDU') / count(origin) - 0.007163601161665053) + abs(count(*) filter (where origin = 'RSW') / count(origin) - 0.007099064214262665) + abs(count(*) filter (where origin = 'IND') / count(origin) - 0.0069699903194578895) + abs(count(*) filter (where origin = 'MSY') / count(origin) - 0.006840916424653114) + abs(count(*) filter (where origin = 'SJU') / count(origin) - 0.006840916424653114) + abs(count(*) filter (where origin = 'SMF') / count(origin) - 0.006840916424653114) + abs(count(*) filter (where origin = 'MCI') / count(origin) - 0.006131010003226848) + abs(count(*) filter (where origin = 'PBI') / count(origin) - 0.006001936108422072) + abs(count(*) filter (where origin = 'SNA') / count(origin) - 0.005937399161019684) + abs(count(*) filter (where origin = 'CMH') / count(origin) - 0.00574378831881252) + abs(count(*) filter (where origin = 'PIT') / count(origin) - 0.0056147144240077445) + abs(count(*) filter (where origin = 'SAT') / count(origin) - 0.005162955792191029) + abs(count(*) filter (where origin = 'SJC') / count(origin) - 0.0050338818973862534) + abs(count(*) filter (where origin = 'CLE') / count(origin) - 0.004775734107776702) + abs(count(*) filter (where origin = 'OGG') / count(origin) - 0.00451758631816715)) <= 0.7452374954507823"
+ },
+ {
+  "name": "dest_complete_ratio",
+  "sql": "(count(dest) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "dest_str_len",
+  "sql": "(avg(length(dest))) between 2.999997 and 3.000003"
+ },
+ {
+  "name": "dest_l1",
+  "sql": "(abs(count(*) filter (where dest = 'ORD') / count(dest) - 0.047821878025169406) + abs(count(*) filter (where dest = 'ATL') / count(dest) - 0.04582123265569538) + abs(count(*) filter (where dest = 'DEN') / count(dest) - 0.0452404001290739) + abs(count(*) filter (where dest = 'DFW') / count(dest) - 0.0452404001290739) + abs(count(*) filter (where dest = 'MCO') / count(dest) - 0.02988060664730558) + abs(count(*) filter (where dest = 'PHX') / count(dest) - 0.029235237173281702) + abs(count(*) filter (where dest = 'LAX') / count(dest) - 0.028073572120038724) + abs(count(*) filter (where dest = 'CLT') / count(dest) - 0.02729912875121007) + abs(count(*) filter (where dest = 'LAS') / count(dest) - 0.02426589222329784) + abs(count(*) filter (where dest = 'MIA') / count(dest) - 0.02265246853823814) + abs(count(*) filter (where dest = 'SEA') / count(dest) - 0.02116811874798322) + abs(count(*) filter (where dest = 'SFO') / count(dest) - 0.020845434010971282) + abs(count(*) filter (where dest = 'DCA') / count(dest) - 0.01936108422071636) + abs(count(*) filter (where dest = 'EWR') / count(dest) - 0.019232010325911583) + abs(count(*) filter (where dest = 'DTW') / count(dest) - 0.018844788641497256) + abs(count(*) filter (where dest = 'SLC') / count(dest) - 0.01845756695708293) + abs(count(*) filter (where dest = 'IAH') / count(dest) - 0.01787673443046144) + abs(count(*) filter (where dest = 'BOS') / count(dest) - 0.017360438851242336) + abs(count(*) filter (where dest = 'FLL') / count(dest) - 0.01729590190383995) + abs(count(*) filter (where dest = 'MSP') / count(dest) - 0.01568247821878025) + abs(count(*) filter (where dest = 'JFK') / count(dest) - 0.015488867376573089) + abs(count(*) filter (where dest = 'LGA') / count(dest) - 0.015295256534365925) + abs(count(*) filter (where dest = 'BNA') / count(dest) - 0.013875443691513391) + abs(count(*) filter (where dest = 'PHL') / count(dest) - 0.013165537270087124) + abs(count(*) filter (where dest = 'BWI') / count(dest) - 0.013036463375282348) + abs(count(*) filter (where dest = 'SAN') / count(dest) - 0.012778315585672797) + abs(count(*) filter (where dest = 'TPA') / count(dest) - 0.012262020006453695) + abs(count(*) filter (where dest = 'HNL') / count(dest) - 0.010325911584382058) + abs(count(*) filter (where dest = 'AUS') / count(dest) - 0.01026137463697967) + abs(count(*) filter (where dest = 'DAL') / count(dest) - 0.00877702484672475) + abs(count(*) filter (where dest = 'MDW') / count(dest) - 0.007938044530493708) + abs(count(*) filter (where dest = 'PDX') / count(dest) - 0.007808970635688932) + abs(count(*) filter (where dest = 'STL') / count(dest) - 0.007808970635688932) + abs(count(*) filter (where dest = 'IAD') / count(dest) - 0.007486285898676993) + abs(count(*) filter (where dest = 'HOU') / count(dest) - 0.007357212003872217) + abs(count(*) filter (where dest = 'RSW') / count(dest) - 0.007099064214262665) + abs(count(*) filter (where dest = 'IND') / count(dest) - 0.0069699903194578895) + abs(count(*) filter (where dest = 'RDU') / count(dest) - 0.0069699903194578895) + abs(count(*) filter (where dest = 'SMF') / count(dest) - 0.006905453372055502) + abs(count(*) filter (where dest = 'MSY') / count(dest) - 0.006840916424653114) + abs(count(*) filter (where dest = 'SJU') / count(dest) - 0.006711842529848338) + abs(count(*) filter (where dest = 'MCI') / count(dest) - 0.006131010003226848) + abs(count(*) filter (where dest = 'PBI') / count(dest) - 0.00606647305582446) + abs(count(*) filter (where dest = 'CMH') / count(dest) - 0.005808325266214908) + abs(count(*) filter (where dest = 'SNA') / count(dest) - 0.005808325266214908) + abs(count(*) filter (where dest = 'PIT') / count(dest) - 0.005679251371410132) + abs(count(*) filter (where dest = 'SAT') / count(dest) - 0.005227492739593417) + abs(count(*) filter (where dest = 'SJC') / count(dest) - 0.0049693449499838655) + abs(count(*) filter (where dest = 'CLE') / count(dest) - 0.004775734107776702) + abs(count(*) filter (where dest = 'OGG') / count(dest) - 0.00451758631816715)) <= 0.7457421334867683"
+ },
+ {
+  "name": "sched_dep_time_complete_ratio",
+  "sql": "(count(sched_dep_time) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "sched_dep_time_max",
+  "sql": "(max(sched_dep_time)) between 2358.997641 and 2359.002359"
+ },
+ {
+  "name": "sched_dep_time_avg",
+  "sql": "(avg(sched_dep_time)) between 1164.9838499366017 and 1458.6290411173866"
+ },
+ {
+  "name": "dep_time_complete_ratio",
+  "sql": "(count(dep_time) / count(*)) between 0.07246434447801575 and 1.8346461471459423"
+ },
+ {
+  "name": "dep_time_avg",
+  "sql": "(avg(dep_time)) between 1093.0672634904672 and 1547.8364675939315"
+ },
+ {
+  "name": "dep_delay_complete_ratio",
+  "sql": "(count(dep_delay) / count(*)) between 0.07128947451027567 and 1.8355918534288798"
+ },
+ {
+  "name": "dep_delay_avg",
+  "sql": "(avg(dep_delay)) between -75.89991380876627 and 103.16727412597503"
+ },
+ {
+  "name": "taxi_out_avg",
+  "sql": "(avg(taxi_out)) between 13.82337770668953 and 25.164164346018996"
+ },
+ {
+  "name": "taxi_in_complete_ratio",
+  "sql": "(count(taxi_in) / count(*)) between 0.06146622942866731 and 1.8431856889254035"
+ },
+ {
+  "name": "taxi_in_min",
+  "sql": "(min(taxi_in)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "taxi_in_avg",
+  "sql": "(avg(taxi_in)) between 2.2365003305817233 and 15.443924071042808"
+ },
+ {
+  "name": "taxi_in_ks",
+  "sql": "(greatest(abs(avg(case when taxi_in is not null then (taxi_in <= 1.0)::int end) - 0.001463057790782736), abs(avg(case when taxi_in is not null then (taxi_in <= 3.0)::int end) - 0.08602779809802487), abs(avg(case when taxi_in is not null then (taxi_in <= 4.0)::int end) - 0.24089246525237748), abs(avg(case when taxi_in is not null then (taxi_in <= 5.0)::int end) - 0.3882955376737381), abs(avg(case when taxi_in is not null then (taxi_in <= 6.0)::int end) - 0.5088514996342356), abs(avg(case when taxi_in is not null then (taxi_in <= 7.0)::int end) - 0.6031455742501829), abs(avg(case when taxi_in is not null then (taxi_in <= 8.0)::int end) - 0.6707388441843453), abs(avg(case when taxi_in is not null then (taxi_in <= 9.0)::int end) - 0.7231894659839063), abs(avg(case when taxi_in is not null then (taxi_in <= 10.0)::int end) - 0.7665691294806145), abs(avg(case when taxi_in is not null then (taxi_in <= 11.0)::int end) - 0.8011704462326262), abs(avg(case when taxi_in is not null then (taxi_in <= 13.0)::int end) - 0.853474762253109), abs(avg(case when taxi_in is not null then (taxi_in <= 16.0)::int end) - 0.9006583760058522), abs(avg(case when taxi_in is not null then (taxi_in <= 23.0)::int end) - 0.9533284564740307))) <= 0.6168328672800807"
+ },
+ {
+  "name": "sched_arr_time_complete_ratio",
+  "sql": "(count(sched_arr_time) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "sched_arr_time_max",
+  "sql": "(max(sched_arr_time)) between 2358.997641 and 2359.002359"
+ },
+ {
+  "name": "sched_arr_time_avg",
+  "sql": "(avg(sched_arr_time)) between 1391.7081139474117 and 1623.8985405761932"
+ },
+ {
+  "name": "arr_time_complete_ratio",
+  "sql": "(count(arr_time) / count(*)) between 0.06146622942866731 and 1.8431856889254035"
+ },
+ {
+  "name": "arr_time_avg",
+  "sql": "(avg(arr_time)) between 1308.8294474383065 and 1656.1510028972857"
+ },
+ {
+  "name": "arr_time_min",
+  "sql": "(min(arr_time)) between -7.625292037984885 and 9.689808167017144"
+ },
+ {
+  "name": "arr_delay_complete_ratio",
+  "sql": "(count(arr_delay) / count(*)) between 0.06081178555379618 and 1.8403928474110651"
+ },
+ {
+  "name": "arr_delay_avg",
+  "sql": "(avg(arr_delay)) between -99.38367961212711 and 113.5676190649539"
+ },
+ {
+  "name": "arr_delay_min",
+  "sql": "(min(arr_delay)) between -387.1742474924975 and 257.8839249118524"
+ },
+ {
+  "name": "cancelled_complete_ratio",
+  "sql": "(count(cancelled) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "cancelled_min",
+  "sql": "(min(cancelled)) between -1e-06 and 1e-06"
+ },
+ {
+  "name": "cancelled_max",
+  "sql": "(max(cancelled)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "diverted_complete_ratio",
+  "sql": "(count(diverted) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "diverted_min",
+  "sql": "(min(diverted)) between -1e-06 and 1e-06"
+ },
+ {
+  "name": "diverted_max",
+  "sql": "(max(diverted)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "diverted_avg",
+  "sql": "(avg(diverted)) between -0.00843427207912414 and 0.01261662395260032"
+ },
+ {
+  "name": "sched_minutes_complete_ratio",
+  "sql": "(count(sched_minutes) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "sched_minutes_avg",
+  "sql": "(avg(sched_minutes)) between 133.98187107976034 and 171.44596908519642"
+ },
+ {
+  "name": "actual_minutes_complete_ratio",
+  "sql": "(count(actual_minutes) / count(*)) between 0.06081178555379618 and 1.8403928474110651"
+ },
+ {
+  "name": "actual_minutes_avg",
+  "sql": "(avg(actual_minutes)) between 116.19714047731404 and 176.6146747601887"
+ },
+ {
+  "name": "air_minutes_complete_ratio",
+  "sql": "(count(air_minutes) / count(*)) between 0.06081178555379618 and 1.8403928474110651"
+ },
+ {
+  "name": "air_minutes_avg",
+  "sql": "(avg(air_minutes)) between 97.00740200062761 and 139.15976341902734"
+ },
+ {
+  "name": "air_minutes_max",
+  "sql": "(max(air_minutes)) between -723.2196414900305 and 1998.5099640706758"
+ },
+ {
+  "name": "distance_complete_ratio",
+  "sql": "(count(distance) / count(*)) between 0.999999 and 1.000001"
+ },
+ {
+  "name": "distance_max",
+  "sql": "(max(distance)) between 4982.995017 and 4983.004983"
+ },
+ {
+  "name": "distance_avg",
+  "sql": "(avg(distance)) between 661.1777558183603 and 1031.0646766509158"
+ }
+]

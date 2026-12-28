@@ -1,0 +1,497 @@
+[
+ {
+  "name": "deequ_0",
+  "sql": "count(actual_minutes) / count(*) >= 0.95",
+  "deequ": ".hasCompleteness(\"actual_minutes\", _ >= 0.95, Some(\"It should be above 0.95!\"))"
+ },
+ {
+  "name": "deequ_1",
+  "sql": "count(air_minutes) / count(*) >= 0.95",
+  "deequ": ".hasCompleteness(\"air_minutes\", _ >= 0.95, Some(\"It should be above 0.95!\"))"
+ },
+ {
+  "name": "deequ_2",
+  "sql": "count(arr_delay) / count(*) >= 0.95",
+  "deequ": ".hasCompleteness(\"arr_delay\", _ >= 0.95, Some(\"It should be above 0.95!\"))"
+ },
+ {
+  "name": "deequ_3",
+  "sql": "count(arr_time) / count(*) >= 0.95",
+  "deequ": ".hasCompleteness(\"arr_time\", _ >= 0.95, Some(\"It should be above 0.95!\"))"
+ },
+ {
+  "name": "deequ_4",
+  "sql": "count(dep_delay) / count(*) >= 0.95",
+  "deequ": ".hasCompleteness(\"dep_delay\", _ >= 0.95, Some(\"It should be above 0.95!\"))"
+ },
+ {
+  "name": "deequ_5",
+  "sql": "count(dep_time) / count(*) >= 0.95",
+  "deequ": ".hasCompleteness(\"dep_time\", _ >= 0.95, Some(\"It should be above 0.95!\"))"
+ },
+ {
+  "name": "deequ_6",
+  "sql": "count(taxi_in) / count(*) >= 0.95",
+  "deequ": ".hasCompleteness(\"taxi_in\", _ >= 0.95, Some(\"It should be above 0.95!\"))"
+ },
+ {
+  "name": "deequ_7",
+  "sql": "count(taxi_out) / count(*) >= 0.95",
+  "deequ": ".hasCompleteness(\"taxi_out\", _ >= 0.95, Some(\"It should be above 0.95!\"))"
+ },
+ {
+  "name": "deequ_8",
+  "sql": "max(actual_minutes) = 763.0",
+  "deequ": ".hasMax(\"actual_minutes\", _ == 763.0)"
+ },
+ {
+  "name": "deequ_9",
+  "sql": "max(air_minutes) = 693.0",
+  "deequ": ".hasMax(\"air_minutes\", _ == 693.0)"
+ },
+ {
+  "name": "deequ_10",
+  "sql": "max(arr_delay) = 3339.0",
+  "deequ": ".hasMax(\"arr_delay\", _ == 3339.0)"
+ },
+ {
+  "name": "deequ_11",
+  "sql": "max(arr_time) = 2400.0",
+  "deequ": ".hasMax(\"arr_time\", _ == 2400.0)"
+ },
+ {
+  "name": "deequ_12",
+  "sql": "max(cancelled) = 1.0",
+  "deequ": ".hasMax(\"cancelled\", _ == 1.0)"
+ },
+ {
+  "name": "deequ_13",
+  "sql": "max(dep_delay) = 3339.0",
+  "deequ": ".hasMax(\"dep_delay\", _ == 3339.0)"
+ },
+ {
+  "name": "deequ_14",
+  "sql": "max(dep_time) = 2400.0",
+  "deequ": ".hasMax(\"dep_time\", _ == 2400.0)"
+ },
+ {
+  "name": "deequ_15",
+  "sql": "max(distance) = 4983.0",
+  "deequ": ".hasMax(\"distance\", _ == 4983.0)"
+ },
+ {
+  "name": "deequ_16",
+  "sql": "max(diverted) = 1.0",
+  "deequ": ".hasMax(\"diverted\", _ == 1.0)"
+ },
+ {
+  "name": "deequ_17",
+  "sql": "max(flight_number) = 9914.0",
+  "deequ": ".hasMax(\"flight_number\", _ == 9914.0)"
+ },
+ {
+  "name": "deequ_18",
+  "sql": "max(sched_arr_time) = 2359.0",
+  "deequ": ".hasMax(\"sched_arr_time\", _ == 2359.0)"
+ },
+ {
+  "name": "deequ_19",
+  "sql": "max(sched_dep_time) = 2359.0",
+  "deequ": ".hasMax(\"sched_dep_time\", _ == 2359.0)"
+ },
+ {
+  "name": "deequ_20",
+  "sql": "max(sched_minutes) = 1202.0",
+  "deequ": ".hasMax(\"sched_minutes\", _ == 1202.0)"
+ },
+ {
+  "name": "deequ_21",
+  "sql": "max(taxi_in) = 261.0",
+  "deequ": ".hasMax(\"taxi_in\", _ == 261.0)"
+ },
+ {
+  "name": "deequ_22",
+  "sql": "max(taxi_out) = 213.0",
+  "deequ": ".hasMax(\"taxi_out\", _ == 213.0)"
+ },
+ {
+  "name": "deequ_23",
+  "sql": "max(length(airline)) <= 2.0",
+  "deequ": ".hasMaxLength(\"airline\", _ <= 2.0)"
+ },
+ {
+  "name": "deequ_24",
+  "sql": "max(length(dest)) <= 3.0",
+  "deequ": ".hasMaxLength(\"dest\", _ <= 3.0)"
+ },
+ {
+  "name": "deequ_25",
+  "sql": "max(length(origin)) <= 3.0",
+  "deequ": ".hasMaxLength(\"origin\", _ <= 3.0)"
+ },
+ {
+  "name": "deequ_26",
+  "sql": "avg(actual_minutes) = 763.0",
+  "deequ": ".hasMean(\"actual_minutes\", _ == 763.0)"
+ },
+ {
+  "name": "deequ_27",
+  "sql": "avg(air_minutes) = 693.0",
+  "deequ": ".hasMean(\"air_minutes\", _ == 693.0)"
+ },
+ {
+  "name": "deequ_28",
+  "sql": "avg(arr_delay) = 3339.0",
+  "deequ": ".hasMean(\"arr_delay\", _ == 3339.0)"
+ },
+ {
+  "name": "deequ_29",
+  "sql": "avg(arr_time) = 2400.0",
+  "deequ": ".hasMean(\"arr_time\", _ == 2400.0)"
+ },
+ {
+  "name": "deequ_30",
+  "sql": "avg(cancelled) = 1.0",
+  "deequ": ".hasMean(\"cancelled\", _ == 1.0)"
+ },
+ {
+  "name": "deequ_31",
+  "sql": "avg(dep_delay) = 3339.0",
+  "deequ": ".hasMean(\"dep_delay\", _ == 3339.0)"
+ },
+ {
+  "name": "deequ_32",
+  "sql": "avg(dep_time) = 2400.0",
+  "deequ": ".hasMean(\"dep_time\", _ == 2400.0)"
+ },
+ {
+  "name": "deequ_33",
+  "sql": "avg(distance) = 4983.0",
+  "deequ": ".hasMean(\"distance\", _ == 4983.0)"
+ },
+ {
+  "name": "deequ_34",
+  "sql": "avg(diverted) = 1.0",
+  "deequ": ".hasMean(\"diverted\", _ == 1.0)"
+ },
+ {
+  "name": "deequ_35",
+  "sql": "avg(flight_number) = 9914.0",
+  "deequ": ".hasMean(\"flight_number\", _ == 9914.0)"
+ },
+ {
+  "name": "deequ_36",
+  "sql": "avg(sched_arr_time) = 2359.0",
+  "deequ": ".hasMean(\"sched_arr_time\", _ == 2359.0)"
+ },
+ {
+  "name": "deequ_37",
+  "sql": "avg(sched_dep_time) = 2359.0",
+  "deequ": ".hasMean(\"sched_dep_time\", _ == 2359.0)"
+ },
+ {
+  "name": "deequ_38",
+  "sql": "avg(sched_minutes) = 1202.0",
+  "deequ": ".hasMean(\"sched_minutes\", _ == 1202.0)"
+ },
+ {
+  "name": "deequ_39",
+  "sql": "avg(taxi_in) = 261.0",
+  "deequ": ".hasMean(\"taxi_in\", _ == 261.0)"
+ },
+ {
+  "name": "deequ_40",
+  "sql": "avg(taxi_out) = 213.0",
+  "deequ": ".hasMean(\"taxi_out\", _ == 213.0)"
+ },
+ {
+  "name": "deequ_41",
+  "sql": "min(actual_minutes) = 17.0",
+  "deequ": ".hasMin(\"actual_minutes\", _ == 17.0)"
+ },
+ {
+  "name": "deequ_42",
+  "sql": "min(air_minutes) = 9.0",
+  "deequ": ".hasMin(\"air_minutes\", _ == 9.0)"
+ },
+ {
+  "name": "deequ_43",
+  "sql": "min(arr_delay) = -85.0",
+  "deequ": ".hasMin(\"arr_delay\", _ == -85.0)"
+ },
+ {
+  "name": "deequ_44",
+  "sql": "min(arr_time) = 1.0",
+  "deequ": ".hasMin(\"arr_time\", _ == 1.0)"
+ },
+ {
+  "name": "deequ_45",
+  "sql": "min(cancelled) = 0.0",
+  "deequ": ".hasMin(\"cancelled\", _ == 0.0)"
+ },
+ {
+  "name": "deequ_46",
+  "sql": "min(dep_delay) = -59.0",
+  "deequ": ".hasMin(\"dep_delay\", _ == -59.0)"
+ },
+ {
+  "name": "deequ_47",
+  "sql": "min(dep_time) = 1.0",
+  "deequ": ".hasMin(\"dep_time\", _ == 1.0)"
+ },
+ {
+  "name": "deequ_48",
+  "sql": "min(distance) = 31.0",
+  "deequ": ".hasMin(\"distance\", _ == 31.0)"
+ },
+ {
+  "name": "deequ_49",
+  "sql": "min(diverted) = 0.0",
+  "deequ": ".hasMin(\"diverted\", _ == 0.0)"
+ },
+ {
+  "name": "deequ_50",
+  "sql": "min(flight_number) = 1.0",
+  "deequ": ".hasMin(\"flight_number\", _ == 1.0)"
+ },
+ {
+  "name": "deequ_51",
+  "sql": "min(sched_arr_time) = 1.0",
+  "deequ": ".hasMin(\"sched_arr_time\", _ == 1.0)"
+ },
+ {
+  "name": "deequ_52",
+  "sql": "min(sched_dep_time) = 2.0",
+  "deequ": ".hasMin(\"sched_dep_time\", _ == 2.0)"
+ },
+ {
+  "name": "deequ_53",
+  "sql": "min(sched_minutes) = -64.0",
+  "deequ": ".hasMin(\"sched_minutes\", _ == -64.0)"
+ },
+ {
+  "name": "deequ_54",
+  "sql": "min(taxi_in) = 1.0",
+  "deequ": ".hasMin(\"taxi_in\", _ == 1.0)"
+ },
+ {
+  "name": "deequ_55",
+  "sql": "min(taxi_out) = 1.0",
+  "deequ": ".hasMin(\"taxi_out\", _ == 1.0)"
+ },
+ {
+  "name": "deequ_56",
+  "sql": "min(length(airline)) >= 2.0",
+  "deequ": ".hasMinLength(\"airline\", _ >= 2.0)"
+ },
+ {
+  "name": "deequ_57",
+  "sql": "min(length(dest)) >= 3.0",
+  "deequ": ".hasMinLength(\"dest\", _ >= 3.0)"
+ },
+ {
+  "name": "deequ_58",
+  "sql": "min(length(origin)) >= 3.0",
+  "deequ": ".hasMinLength(\"origin\", _ >= 3.0)"
+ },
+ {
+  "name": "deequ_59",
+  "sql": "stddev_pop(actual_minutes) = 74.49050701500522",
+  "deequ": ".hasStandardDeviation(\"actual_minutes\", _ == 74.49050701500522)"
+ },
+ {
+  "name": "deequ_60",
+  "sql": "stddev_pop(air_minutes) = 72.55597041870782",
+  "deequ": ".hasStandardDeviation(\"air_minutes\", _ == 72.55597041870782)"
+ },
+ {
+  "name": "deequ_61",
+  "sql": "stddev_pop(arr_delay) = 63.39607874110307",
+  "deequ": ".hasStandardDeviation(\"arr_delay\", _ == 63.39607874110307)"
+ },
+ {
+  "name": "deequ_62",
+  "sql": "stddev_pop(arr_time) = 520.0512710051173",
+  "deequ": ".hasStandardDeviation(\"arr_time\", _ == 520.0512710051173)"
+ },
+ {
+  "name": "deequ_63",
+  "sql": "stddev_pop(cancelled) = 0.21190170837603875",
+  "deequ": ".hasStandardDeviation(\"cancelled\", _ == 0.21190170837603875)"
+ },
+ {
+  "name": "deequ_64",
+  "sql": "stddev_pop(dep_delay) = 60.968420914629526",
+  "deequ": ".hasStandardDeviation(\"dep_delay\", _ == 60.968420914629526)"
+ },
+ {
+  "name": "deequ_65",
+  "sql": "stddev_pop(dep_time) = 491.64439726582236",
+  "deequ": ".hasStandardDeviation(\"dep_time\", _ == 491.64439726582236)"
+ },
+ {
+  "name": "deequ_66",
+  "sql": "stddev_pop(distance) = 603.7708834021983",
+  "deequ": ".hasStandardDeviation(\"distance\", _ == 603.7708834021983)"
+ },
+ {
+  "name": "deequ_67",
+  "sql": "stddev_pop(diverted) = 0.045849408292600695",
+  "deequ": ".hasStandardDeviation(\"diverted\", _ == 0.045849408292600695)"
+ },
+ {
+  "name": "deequ_68",
+  "sql": "stddev_pop(flight_number) = 1637.3024654392111",
+  "deequ": ".hasStandardDeviation(\"flight_number\", _ == 1637.3024654392111)"
+ },
+ {
+  "name": "deequ_69",
+  "sql": "stddev_pop(sched_arr_time) = 495.44382111449653",
+  "deequ": ".hasStandardDeviation(\"sched_arr_time\", _ == 495.44382111449653)"
+ },
+ {
+  "name": "deequ_70",
+  "sql": "stddev_pop(sched_dep_time) = 477.70653528017954",
+  "deequ": ".hasStandardDeviation(\"sched_dep_time\", _ == 477.70653528017954)"
+ },
+ {
+  "name": "deequ_71",
+  "sql": "stddev_pop(sched_minutes) = 74.02939732207214",
+  "deequ": ".hasStandardDeviation(\"sched_minutes\", _ == 74.02939732207214)"
+ },
+ {
+  "name": "deequ_72",
+  "sql": "stddev_pop(taxi_in) = 7.843002943039247",
+  "deequ": ".hasStandardDeviation(\"taxi_in\", _ == 7.843002943039247)"
+ },
+ {
+  "name": "deequ_73",
+  "sql": "stddev_pop(taxi_out) = 11.613867493735885",
+  "deequ": ".hasStandardDeviation(\"taxi_out\", _ == 11.613867493735885)"
+ },
+ {
+  "name": "deequ_74",
+  "sql": "count(*) = count(airline)",
+  "deequ": ".isComplete(\"airline\")"
+ },
+ {
+  "name": "deequ_75",
+  "sql": "count(*) = count(cancelled)",
+  "deequ": ".isComplete(\"cancelled\")"
+ },
+ {
+  "name": "deequ_76",
+  "sql": "count(*) = count(dest)",
+  "deequ": ".isComplete(\"dest\")"
+ },
+ {
+  "name": "deequ_77",
+  "sql": "count(*) = count(distance)",
+  "deequ": ".isComplete(\"distance\")"
+ },
+ {
+  "name": "deequ_78",
+  "sql": "count(*) = count(diverted)",
+  "deequ": ".isComplete(\"diverted\")"
+ },
+ {
+  "name": "deequ_79",
+  "sql": "count(*) = count(flight_date)",
+  "deequ": ".isComplete(\"flight_date\")"
+ },
+ {
+  "name": "deequ_80",
+  "sql": "count(*) = count(flight_number)",
+  "deequ": ".isComplete(\"flight_number\")"
+ },
+ {
+  "name": "deequ_81",
+  "sql": "count(*) = count(origin)",
+  "deequ": ".isComplete(\"origin\")"
+ },
+ {
+  "name": "deequ_82",
+  "sql": "count(*) = count(sched_arr_time)",
+  "deequ": ".isComplete(\"sched_arr_time\")"
+ },
+ {
+  "name": "deequ_83",
+  "sql": "count(*) = count(sched_dep_time)",
+  "deequ": ".isComplete(\"sched_dep_time\")"
+ },
+ {
+  "name": "deequ_84",
+  "sql": "count(*) = count(sched_minutes)",
+  "deequ": ".isComplete(\"sched_minutes\")"
+ },
+ {
+  "name": "deequ_85",
+  "sql": "count(*) filter (where airline is null or airline::varchar in ('WN', 'DL', 'AA', 'OO', 'UA', 'YX', 'AS', 'MQ', 'OH')) / count(*) >= 0.89",
+  "deequ": ".isContainedIn(\"airline\", Array(\"WN\", \"DL\", \"AA\", \"OO\", \"UA\", \"YX\", \"AS\", \"MQ\", \"OH\"), _ >= 0.89, Some(\"It should be above 0.89!\"))"
+ },
+ {
+  "name": "deequ_86",
+  "sql": "count(*) filter (where airline is null or airline::varchar in ('WN', 'DL', 'AA', 'OO', 'UA', 'YX', 'AS', 'MQ', 'OH', 'B6', 'F9', 'NK', 'G4')) = count(*)",
+  "deequ": ".isContainedIn(\"airline\", Array(\"WN\", \"DL\", \"AA\", \"OO\", \"UA\", \"YX\", \"AS\", \"MQ\", \"OH\", \"B6\", \"F9\", \"NK\", \"G4\"))"
+ },
+ {
+  "name": "deequ_87",
+  "sql": "coalesce(min(actual_minutes) >= 0, true)",
+  "deequ": ".isNonNegative(\"actual_minutes\")"
+ },
+ {
+  "name": "deequ_88",
+  "sql": "coalesce(min(air_minutes) >= 0, true)",
+  "deequ": ".isNonNegative(\"air_minutes\")"
+ },
+ {
+  "name": "deequ_89",
+  "sql": "coalesce(min(arr_time) >= 0, true)",
+  "deequ": ".isNonNegative(\"arr_time\")"
+ },
+ {
+  "name": "deequ_90",
+  "sql": "coalesce(min(cancelled) >= 0, true)",
+  "deequ": ".isNonNegative(\"cancelled\")"
+ },
+ {
+  "name": "deequ_91",
+  "sql": "coalesce(min(dep_time) >= 0, true)",
+  "deequ": ".isNonNegative(\"dep_time\")"
+ },
+ {
+  "name": "deequ_92",
+  "sql": "coalesce(min(distance) >= 0, true)",
+  "deequ": ".isNonNegative(\"distance\")"
+ },
+ {
+  "name": "deequ_93",
+  "sql": "coalesce(min(diverted) >= 0, true)",
+  "deequ": ".isNonNegative(\"diverted\")"
+ },
+ {
+  "name": "deequ_94",
+  "sql": "coalesce(min(flight_number) >= 0, true)",
+  "deequ": ".isNonNegative(\"flight_number\")"
+ },
+ {
+  "name": "deequ_95",
+  "sql": "coalesce(min(sched_arr_time) >= 0, true)",
+  "deequ": ".isNonNegative(\"sched_arr_time\")"
+ },
+ {
+  "name": "deequ_96",
+  "sql": "coalesce(min(sched_dep_time) >= 0, true)",
+  "deequ": ".isNonNegative(\"sched_dep_time\")"
+ },
+ {
+  "name": "deequ_97",
+  "sql": "coalesce(min(taxi_in) >= 0, true)",
+  "deequ": ".isNonNegative(\"taxi_in\")"
+ },
+ {
+  "name": "deequ_98",
+  "sql": "coalesce(min(taxi_out) >= 0, true)",
+  "deequ": ".isNonNegative(\"taxi_out\")"
+ }
+]
