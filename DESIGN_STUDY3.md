@@ -1,7 +1,7 @@
 # Study 3: does feedback carry over to errors it did not describe?
 
-**Status: DRAFT.** It is locked only by the tag `prereg-study3` on GitHub. No model may be run on these datasets before that. After
-the tag nothing here or in the code changes; a needed fix gets its own commit and tag, and is reported.
+**Status: approved by Nitin Gaonkar on 27 December 2026 (US Pacific time) and locked by the tag `prereg-study3`**, before any model was run
+on these datasets. After the tag nothing here or in the code changes; a needed fix gets its own commit and tag, and is reported.
 
 ## What was already seen
 Experiments 1 and 2 (taxi data, Claude Opus 5.6). In experiment 2 feedback gained 29 points over a plain retry on shown damage and 6 on
