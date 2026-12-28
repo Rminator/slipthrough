@@ -1,5 +1,5 @@
-"""Download the study 3 datasets and build one table of daily batches each. `python prepare_study3.py bitcoin|weather`"""
-import re, sys, urllib.request
+"""Download the study 3 datasets and build one table of daily batches each. `python prepare_study3.py bitcoin|weather|flights`"""
+import re, sys, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import duckdb
@@ -9,6 +9,7 @@ MONTHS = ("2026-01", "2026-02", "2026-03", "2026-07")  # January is what check w
 BTC = "https://aws-public-blockchain.s3.us-east-2.amazonaws.com/"
 BTC_COLS = ["block_number", "index", "block_timestamp", "version", "size", "virtual_size", "lock_time", "input_count",
             "output_count", "is_coinbase", "input_value", "output_value", "fee"]
+BTS = "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_{}_{}.zip"
 GHCN = "https://noaa-ghcn-pds.s3.amazonaws.com/csv.gz/by_year/2026.csv.gz"
 
 
@@ -51,9 +52,42 @@ def weather(con):
         order by batch_date, rid""")
 
 
+FLIGHT_COLS = {  # our name: (name in the file, type)
+    "flight_date": ("FlightDate", "date"), "airline": ("Reporting_Airline", "varchar"), "flight_number": ("Flight_Number_Reporting_Airline", "int"),
+    "origin": ("Origin", "varchar"), "dest": ("Dest", "varchar"), "sched_dep_time": ("CRSDepTime", "int"), "dep_time": ("DepTime", "int"),
+    "dep_delay": ("DepDelay", "double"), "taxi_out": ("TaxiOut", "double"), "taxi_in": ("TaxiIn", "double"),
+    "sched_arr_time": ("CRSArrTime", "int"), "arr_time": ("ArrTime", "int"), "arr_delay": ("ArrDelay", "double"),
+    "cancelled": ("Cancelled", "double"), "diverted": ("Diverted", "double"), "sched_minutes": ("CRSElapsedTime", "double"),
+    "actual_minutes": ("ActualElapsedTime", "double"), "air_minutes": ("AirTime", "double"), "distance": ("Distance", "double")}
+
+
+def flights(con):
+    folder = DATA / "flights"
+    folder.mkdir(exist_ok=True)
+
+    def fetch(m):
+        out = folder / f"{m}.csv"
+        if not out.exists():
+            z = folder / f"{m}.zip"
+            if not z.exists():
+                year, month = m.split("-")
+                urllib.request.urlretrieve(BTS.format(year, int(month)), z.with_suffix(".part"))
+                z.with_suffix(".part").rename(z)
+            with zipfile.ZipFile(z) as f, f.open(next(n for n in f.namelist() if n.endswith(".csv"))) as src, open(out.with_suffix(".tmp"), "wb") as dst:
+                while part := src.read(2**22):
+                    dst.write(part)
+            out.with_suffix(".tmp").rename(out)
+    with ThreadPoolExecutor(4) as ex:
+        list(ex.map(fetch, MONTHS))
+    cols = ", ".join(f'nullif("{src}", \'\')::{t} as {c}' for c, (src, t) in FLIGHT_COLS.items())
+    con.execute(f"""create or replace table rows as select *, flight_date batch_date,
+        row_number() over (order by flight_date, sched_dep_time, airline, flight_number, origin, dest) rid
+        from (select {cols} from read_csv('{folder}/*.csv', header = true, all_varchar = true)) order by batch_date, rid""")
+
+
 if __name__ == "__main__":
     name = sys.argv[1]
     DATA.mkdir(exist_ok=True)
     con = duckdb.connect(str(DATA / f"{name}.duckdb"))
-    {"bitcoin": bitcoin, "weather": weather}[name](con)
+    {"bitcoin": bitcoin, "weather": weather, "flights": flights}[name](con)
     print(con.sql("select strftime(batch_date, '%Y-%m') as m, count(distinct batch_date) as n_days, count(*) as n_rows, count(distinct rid) as n_ids from rows group by 1 order by 1"))

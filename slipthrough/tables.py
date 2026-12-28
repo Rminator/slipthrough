@@ -84,3 +84,16 @@ WEATHER = Table("weather", order="station_id", category="source = '7'", edits={
     "recoded": ("source = '7'", {"source": "'C'"}),
     "blanked": ("prcp is not null", {"prcp": "null"}),
 })
+
+FLIGHTS = Table("flights", order="sched_dep_time", category="airline in ('WN', 'AA')", edits={
+    "wrong_unit": ("true", {"distance": "round(distance * 1.609344)"}),  # kilometres
+    "too_high": ("air_minutes is not null", {"air_minutes": "round(air_minutes * 1.2)"}),
+    "zeroed": ("taxi_out > 0", {"taxi_out": "0"}),
+    "rounded": ("arr_delay % 10 <> 0", {"arr_delay": "round(arr_delay, -1)"}),
+    "swapped": ("taxi_out <> taxi_in", {"taxi_out": "taxi_in", "taxi_in": "taxi_out"}),
+    "shifted_time": ("arr_time is not null", {"arr_time": "(arr_time + 99) % 2400 + 1"}),
+    "recoded": ("cancelled = 0", {"cancelled": "1"}),
+    "blanked": ("sched_minutes is not null", {"sched_minutes": "null"}),
+})
+
+TABLES = {t.name: t for t in (BITCOIN, WEATHER, FLIGHTS)}

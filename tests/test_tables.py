@@ -1,7 +1,7 @@
 import datetime as dt
 import duckdb, pytest
 from slipthrough import evaluate
-from slipthrough.tables import BITCOIN, KINDS, VALUE_KINDS, WEATHER, Table
+from slipthrough.tables import BITCOIN, FLIGHTS, KINDS, VALUE_KINDS, WEATHER, Table
 
 D = "2026-01-08"
 N = 1000
@@ -11,8 +11,11 @@ MAKE = {
         1 + (i % 10 < 7)::int "version", 1.0 + i / 7.0 output_value, 0.001 + (i % 5) / 1000.0 fee, 1 + i % 3 input_count, 4 + i % 2 output_count, 140 + i % 9 virtual_size from range(14000) t(i)""",
     "weather": """select i rid, date '2026-01-01' + (i // 1000)::int batch_date, date '2026-01-01' + (i // 1000)::int obs_date, 'S' || lpad((i % 1000)::varchar, 4, '0') station_id,
         case when i % 2 = 0 then '7' else 'S' end source, 700 + i % 50 obs_time, 10.5 + i % 20 tmax, 1.0 + i % 9 tmin, (i % 4)::double prcp from range(14000) t(i)""",
+    "flights": """select i rid, date '2026-01-01' + (i // 1000)::int batch_date, 500 + (i % 1000) sched_dep_time, 1 + i % 2400 arr_time,
+        case when i % 5 < 2 then 'WN' else 'DL' end airline, 200.0 + i % 90 distance, 60.0 + i % 30 air_minutes, 10.0 + i % 5 taxi_out, 4.0 + i % 3 taxi_in,
+        (i % 9)::double - 20 arr_delay, (i % 50 = 0)::int::double cancelled, 90.0 sched_minutes from range(14000) t(i)""",
 }
-CASES = [(t, k) for t in (BITCOIN, WEATHER) for k in KINDS]
+CASES = [(t, k) for t in (BITCOIN, WEATHER, FLIGHTS) for k in KINDS]
 
 @pytest.fixture
 def con():

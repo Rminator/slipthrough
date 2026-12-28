@@ -9,7 +9,7 @@ dependencies = ["duckdb>=1.0"]
 [project.optional-dependencies]
 test = ["pytest"]
 plot = ["matplotlib"]
-study3 = ["pyarrow", "fsspec", "aiohttp"]
+study3 = ["duckdb==2.0.1", "numpy", "pyarrow", "fsspec", "aiohttp"]
 [build-system]
 requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
