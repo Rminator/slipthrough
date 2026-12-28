@@ -8,10 +8,10 @@ Every call is a new session with no tools, project files, memory or settings. AP
 environment, so nothing is billed to an API account. Replies are saved as they arrive; stop and rerun freely.
 """
 import argparse, datetime as dt, json, os, subprocess, tempfile
-from study3 import ARMS, MODELS, ROOT, connect, draft_prompt, drafts, parse_suite, revision_prompt, sha
+from study3 import ARMS, FINGERPRINT, MODELS, ROOT, connect, draft_prompt, drafts, fingerprint, parse_suite, revision_prompt, sha
 
 TAG, EFFORT, MAX_OUTPUT, TIMEOUT_S, TRIES = "prereg-study3", "medium", 32000, 1800, 3
-FROZEN = ["DESIGN_STUDY3.md", "pyproject.toml", "slipthrough", "study3.py", "study3_run.py", "study3_score.py", "prepare_study3.py"]
+FROZEN = ["DESIGN_STUDY3.md", "pyproject.toml", "slipthrough", "study3.py", "study3_run.py", "study3_score.py", "prepare_study3.py", "snapshots"]
 FLAGS = ["--effort", EFFORT, "--output-format", "stream-json", "--verbose", "--system-prompt", "", "--tools", "", "--safe-mode",
          "--setting-sources", "", "--strict-mcp-config", "--disable-slash-commands", "--no-session-persistence"]
 KEEP_ENV = {"PATH", "HOME", "USER", "LOGNAME", "SHELL", "TMPDIR", "LANG", "LC_ALL", "TERM", "HTTP_PROXY", "HTTPS_PROXY", "NO_PROXY",
@@ -136,6 +136,9 @@ def main():
                 if r["paid_credits"]: raise Stop("Paid usage credits covered that call. Turn them off in Claude under Settings > Usage.")
         elif a.action == "go":
             check_tag()
+            for d, want in FINGERPRINT.items():
+                if not (ROOT / f"data/{d}.duckdb").exists() or fingerprint(d) != want:
+                    raise Stop(f"The {d} data is missing or differs from the study's. Run `python prepare_study3.py {d}`.")
             version = check_signin()
             seen = {r["claude_code"] for r in log.ok.values()}
             if seen - {version}: raise Stop(f"Claude Code changed from {seen} to {version}. Reinstall the earlier version first.")

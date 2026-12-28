@@ -66,6 +66,17 @@ def connect(dataset):
     return con, [d for d in days if d.month == 1], [d for d in days if d.month != 1]
 
 
+FINGERPRINT = {"bitcoin": (15085127, 871430227), "weather": (1300093, 933823057), "flights": (2303112, 931316097)}
+
+
+def fingerprint(dataset):
+    """Row count and a hash of all rows. Needs the pinned DuckDB version."""
+    con = duckdb.connect(str(ROOT / f"data/{dataset}.duckdb"), read_only=True)
+    out = con.execute("select count(*), (sum(hash(rows)::hugeint) % 1000000007)::bigint from rows").fetchone()
+    con.close()
+    return out
+
+
 def draft_prompt(con, dataset):
     jan = "(select * exclude (rid) from rows where month(batch_date) = 1)"
     cols = [(n, t) for n, t, *_ in con.execute(f"describe select * from {jan}").fetchall()]

@@ -1,8 +1,9 @@
-"""Download the study 3 datasets and build one table of daily batches each. `python prepare_study3.py bitcoin|weather|flights`"""
+"""Download the study 3 datasets and build one table of daily batches each. `python prepare_study3.py`, or name some of them."""
 import re, sys, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import duckdb
+from study3 import FINGERPRINT, fingerprint
 
 DATA = Path(__file__).parent / "data"
 MONTHS = ("2026-01", "2026-02", "2026-03", "2026-07")  # January is what check writers see
@@ -36,6 +37,11 @@ def bitcoin(con):
 
 
 def weather(con):
+    """NOAA keeps revising its file, so the study uses the copy saved in the repository. Delete it to rebuild from NOAA."""
+    saved = Path(__file__).parent / "snapshots/weather_2026.parquet"
+    if saved.exists():
+        con.execute(f"create or replace table rows as select * from '{saved}' order by batch_date, rid")
+        return
     f = DATA / "ghcn_2026.csv.gz"
     if not f.exists():
         urllib.request.urlretrieve(GHCN, f.with_suffix(".part"))
@@ -86,8 +92,10 @@ def flights(con):
 
 
 if __name__ == "__main__":
-    name = sys.argv[1]
     DATA.mkdir(exist_ok=True)
-    con = duckdb.connect(str(DATA / f"{name}.duckdb"))
-    {"bitcoin": bitcoin, "weather": weather, "flights": flights}[name](con)
-    print(con.sql("select strftime(batch_date, '%Y-%m') as m, count(distinct batch_date) as n_days, count(*) as n_rows, count(distinct rid) as n_ids from rows group by 1 order by 1"))
+    makers = {"weather": weather, "flights": flights, "bitcoin": bitcoin}
+    for name in sys.argv[1:] or makers:
+        con = duckdb.connect(str(DATA / f"{name}.duckdb"))
+        makers[name](con)
+        con.close()
+        print(name, "ready" if fingerprint(name) == FINGERPRINT[name] else f"DIFFERS from the study's data: {fingerprint(name)}")
