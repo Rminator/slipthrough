@@ -11,6 +11,7 @@ Three Claude models wrote and revised checks for three public datasets: Bitcoin 
 - **Naming an error helps.** Checks caught 10.8 points more of a kind of damage when it had been described than when it had been held back (95% interval 4.3 to 18.4). This passed our mark of 10 points, narrowly.
 - **The help barely spreads.** On held-back damage, feedback beat a plain "review and improve" by 1.5 points (−1.1 to 4.0). Under our rules that counts as small, and it may be zero.
 - **A list may be enough.** Listing possible errors did about as well as a full report of test results. The report added 1.0 point (−3.0 to 4.7).
+- **Claude beat automatic tools.** In a comparison added later, its first drafts caught 57% of damage and rejected 4% of good days. The better of two automatic tools caught 23% and rejected 27%.
 
 **In practice: tell the model which failures you fear, and do not assume it has covered the ones you left out.**
 
@@ -86,15 +87,26 @@ So every kind of damage is described once and held back once for the same draft.
 
 **A second pass alone did little.** Plain revisions caught 58.2% of damage on average, against 56.9% for first drafts.
 
-**Against rule-based checks.** Averages over the three datasets:
+### Against automatic tools
 
-| Checks | Damage caught | Good days rejected |
-|---|---|---|
-| Claude's first drafts | 57% | 4% |
-| Simple (missing values, known codes, January's range widened by half on each side) | 8% | 32% |
-| Statistical (January mean ± 3 standard deviations) | 35% | 75% |
+We added this comparison after the results above were known, with its own rules and the tools' checks on GitHub before scoring (`DESIGN_TOOLS.md`). It asks whether Claude's first drafts beat checks that software writes from the same month of clean data. Averages over the three datasets:
 
-The simple checks' rejections come mostly from Bitcoin, where block numbers rise every day and leave January's range. A person would not write that check, so this is a weak baseline.
+| Checks | Damage caught | Good days rejected | Claude minus tool, caught |
+|---|---|---|---|
+| **Claude's first drafts** | **57%** | **4%** | |
+| History method [1], main comparison | 23% | 27% | 34 points (16 to 51) |
+| History method, looser limits | 23% | 31% | 34 points (16 to 51) |
+| Deequ [10], a widely used library | 13% | 19% | 44 points (23 to 65) |
+
+By the rules set in advance, Claude did better than each tool: it caught more and rejected fewer good days.
+
+**Why.** The tools judge one column at a time. Claude also wrote checks that compare columns, such as "inputs minus outputs equals the fee" for Bitcoin, or "the record's date is the batch's date". Those notice a single wrong row.
+
+**Where the tools did as well or better.** On weather the history method caught 34% against Claude's 37%, though it rejected 41% of good days against 7%. Over all datasets it caught more missing rows than Claude: 17% against 11% for a missing block, and 17% against 5% for one group's rows. Counting rows against past days is something Claude's drafts did poorly.
+
+**How fair this is.** The tools read every January row, while Claude saw one page. Against that, the history method is meant to be refitted as new days arrive, and here every set was fixed after January, so seasonal change counts against it. We wrote our own version of it because the authors' code is not public.
+
+Two simpler sets were scored with the main study. Missing-value, known-code and range checks caught 8% and rejected 32%. Limits of three standard deviations around January's daily figures caught 35% but rejected 75%, partly because Bitcoin block numbers rise every day.
 
 ## 6. How firm is this?
 
@@ -120,11 +132,12 @@ We also re-scored 14 randomly chosen results with separately written code. All 1
 - With 12 kinds of damage the intervals are wide. A carry-over of up to about 4 points is still possible.
 - The model could describe a check in only one expression over one day, with no access to earlier days.
 - Later days were assumed to be good. Some hold real disruption, so a rejection is not always wrong.
-- There is no baseline written by data engineers.
+- There is no baseline written by data engineers. We compared Claude with software, not with people.
+- The comparison with tools was planned after Claude's results were known, by the same AI assistant that built one of the tools.
 
 ## Reproducing this
 
-`DESIGN_STUDY3.md` holds the locked plan (tag `prereg-study3`) and `checks/study3/replies.jsonl` every reply. One of the 109 replies was not valid and was asked again, as the plan allows. `python prepare_study3.py` rebuilds the data and `python study3_score.py` the results, in about 15 minutes on four cores. The AI step itself will not repeat exactly.
+`DESIGN_STUDY3.md` holds the locked plan (tag `prereg-study3`) and `checks/study3/replies.jsonl` every reply. One of the 109 replies was not valid and was asked again, as the plan allows. `python prepare_study3.py` rebuilds the data and `python study3_score.py` the results, in about 15 minutes on four cores. `python compare_tools.py score` compares the tools, from the checks saved in `checks/tools`. The AI step itself will not repeat exactly.
 
 ## References
 
@@ -137,3 +150,4 @@ We also re-scored 14 randomly chosen results with separately written code. All 1
 7. [AWS Public Blockchain Data](https://registry.opendata.aws/aws-public-blockchain/)
 8. NOAA. [Global Historical Climatology Network Daily](https://registry.opendata.aws/noaa-ghcn/)
 9. US Bureau of Transportation Statistics. [Reporting Carrier On-Time Performance](https://www.transtats.bts.gov/)
+10. Schelter et al. *Automating Large-Scale Data Quality Verification.* VLDB 2018. [PDF](https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf). Software: [Deequ](https://github.com/awslabs/deequ)
