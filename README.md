@@ -8,6 +8,8 @@ slipthrough damages a day of data by a known amount, runs your checks, and repor
 
 We used it to test AI-written checks on New York taxi data. Showing an AI what its checks missed helped a lot on those errors, and much less on kinds it was not shown. Read the [white paper](PAPER.md).
 
+A larger follow-up tests three Claude models on Bitcoin, weather and flight data, with rules fixed in advance. Read [the follow-up paper](PAPER_STUDY3.md).
+
 > **Status: research code.** The damage functions are written for the taxi data's columns. To use another dataset, adapt `damage()` in `slipthrough/core.py`. Both experiments ended in "stop" under their pre-written rules.
 
 ## Run it
