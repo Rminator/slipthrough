@@ -242,7 +242,7 @@ Percent of damaged days caught, averaged over the six levels. *Held back* and *R
 
 ## Reproducing this
 
-The code, prompts, replies and results are in the project's repository, which is private at the time of writing.
+The code, prompts, replies and results are at [github.com/Rminator/slipthrough](https://github.com/Rminator/slipthrough).
 
 - `DESIGN_STUDY3.md` is the locked plan (tag `prereg-study3`), and `checks/study3/replies.jsonl` holds every reply. One of the 109 replies was not valid and was asked again, as the plan allows.
 - `python prepare_study3.py` rebuilds the data, and `python study3_score.py` recomputes the main results in about 15 minutes on four cores.
